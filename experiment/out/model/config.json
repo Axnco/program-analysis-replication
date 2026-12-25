@@ -1,0 +1,32 @@
+{
+  "backend": "chat_api",
+  "snapshot": "gpt-6-luna",
+  "version_scope": "gateway model ID only",
+  "endpoint_sha256": "75210f213497204788ac00cf93206f4af5fc04f77241d231369f207086f2920b",
+  "packet_sha256": "d4bf6d5772766cd0fd1ee6f9fb6a4c24091d7d1b9f1caf571dbab74f59f32b2f",
+  "prompt_sha256": "16444dbee30511391e73bb611557d6bf66fc1a76bd3f8f73685fbe92b6619434",
+  "script_sha256": "21a799edd739ef5c4da2d269b56247e753f7bce659ba76ff461cdd8a2ab30823",
+  "config_reader_sha256": "aa7a82b0b7ac59bdcfa27f4131b8f91ee8841265bc1dc35a5347b253aec6a4d1",
+  "context": null,
+  "tokenizer": "o200k_base estimated, +11 message overhead",
+  "runtime": "httpx 0.28.1, tiktoken 0.14.0, Python 3.13.18",
+  "sampling": "temperature=0; no tools; independent requests; stream=false",
+  "max_input_tokens": 3500,
+  "max_output_tokens": 256,
+  "max_attempts": 1,
+  "max_cost": null,
+  "billing": "No monetary cap requested by user. Provider prices unavailable; costs unknown.",
+  "totals": {
+    "dev": {
+      "count": 16,
+      "estimated_input": 21352,
+      "max_estimate": 1857
+    },
+    "holdout": {
+      "count": 288,
+      "estimated_input": 384288,
+      "max_estimate": 1880
+    }
+  },
+  "date": "2026-12-22T00:26:52.980878+00:00"
+}

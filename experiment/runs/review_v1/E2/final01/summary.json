@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "versions": 960,
+  "rounds": 2,
+  "baseline_runs": 1920,
+  "intervention_runs": 1920,
+  "target_count": 48,
+  "target_a_counts": {
+    "1": 24,
+    "2": 24
+  },
+  "recovered": 48,
+  "groups": {
+    "targets_0001_b4": {
+      "versions": 48,
+      "baseline_fp": 48,
+      "intervention_fp": 0,
+      "applied_versions": 48,
+      "qplus_fn": 0,
+      "stable": 48
+    },
+    "b4_0011": {
+      "versions": 72,
+      "baseline_fp": 72,
+      "intervention_fp": 0,
+      "applied_versions": 72,
+      "qplus_fn": 0,
+      "stable": 72
+    },
+    "b4_0000": {
+      "versions": 24,
+      "baseline_fp": 0,
+      "intervention_fp": 0,
+      "applied_versions": 24,
+      "qplus_fn": 0,
+      "stable": 24
+    },
+    "a0b4": {
+      "versions": 48,
+      "baseline_fp": 24,
+      "intervention_fp": 0,
+      "applied_versions": 48,
+      "qplus_fn": 0,
+      "stable": 48
+    },
+    "other_768": {
+      "versions": 768,
+      "baseline_fp": 336,
+      "intervention_fp": 336,
+      "applied_versions": 0,
+      "qplus_fn": 0,
+      "stable": 768
+    }
+  },
+  "all_stable": 960,
+  "all_qplus_fn": 0,
+  "archived_baseline_mismatches": 0,
+  "files": {
+    "effects.csv": "a3d56b6c7b15c3d26cef43cec955b7d79f7aedf009a712507659f358920d2bb1",
+    "groups.csv": "a6d808333f62cc86f706910a90c8dea8359aaa2665a4bbe438b9deedd2d4c205",
+    "raw_cli.jsonl": "c72db8a227e67ff0f479b290bee6783e5f02cf6456e4743ddf01cdb8fa024556",
+    "records.csv": "9d599961f8a2ebbfad289dad776de00a1277548979808f38214548e9ceee8c42",
+    "course_regression/raw.jsonl": "faae5f8da0f4a198d3f1e459c8cc454a693d26694c956155790cf50769ff6f07",
+    "course_regression/summary.json": "1290465c0d14557abd639c67060d4a9dd4649a6da1f2543caca005e2f6180c41",
+    "course_regression/witnesses.jsonl": "a4ae4fd0b85dba060d8e72787bba0cbebabec5fa7ba73c076e9c2cf8f9d3e552"
+  },
+  "course_regression": {
+    "status": "passed",
+    "cases": 46,
+    "runs": 276,
+    "witnesses": 23,
+    "mismatches": 0,
+    "failed": 0,
+    "fn": 0,
+    "reference_comparisons": 6,
+    "output": "course_regression"
+  },
+  "baseline_qplus_fn": 0,
+  "intervention_qplus_fn": 0
+}

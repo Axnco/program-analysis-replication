@@ -1,0 +1,11 @@
+{
+  "sealed_utc": "2026-12-22T09:36:12.354638+00:00",
+  "inputs": {
+    "seed_plan.csv": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+    "singles.jsonl": "5979be5a942e3c14cf78c8181303a1b6cb85459e435efc1c883495fabdbf43d8",
+    "predict.py": "b7851ab666d824523e18a3a250795871da13cf2c0aff5f914ffabfd6ef5748e6"
+  },
+  "rows": 288,
+  "predictions_sha256": "a9c5340e5cf596fd79b6bda61a615c499fe3693aa28e0200a1852d9dd983e924",
+  "intervals_sha256": "f767dbf3a55cfd80a7ef3859b0854cfe564575244bb2445831940216edb903d0"
+}

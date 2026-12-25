@@ -1,0 +1,29 @@
+fn main() {
+    let s = 0;
+    input(s);
+    if (s < -4) { halt; }
+    if (s > 4) { halt; }
+    if (s < 0) { wrap2(-3); } else { wrap2(2); }
+    halt;
+}
+
+fn wrap1(v) {
+    return probe(v);
+}
+
+fn wrap2(v) {
+    return wrap1(v);
+}
+
+fn probe(x) {
+    let z = x - 1;
+    let y = z - 5;
+    check(z, y);
+    return 0;
+}
+
+fn check(z, y) {
+    if (z - y != 5) { abort; }
+    if (y == -4) { abort; }
+    return 0;
+}

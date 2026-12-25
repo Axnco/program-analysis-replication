@@ -1,0 +1,45 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < -255) { halt; } else {
+        if (x <= -1) {
+            probe(x);
+        } else {
+            if (x < 0) { halt; } else {
+                if (x <= 255) {
+                    probe(x);
+                } else {
+                    if (x < 256) { halt; } else {
+                        if (x <= 510) {
+                            probe(x);
+                        } else {
+                            halt;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (x == 255) { abort; }
+    return 0;
+}
+
+fn probe(x) {
+    let r = x;
+    if (x < 0) {
+        r = 0;
+    } else {
+        if (x > 255) {
+            r = 255;
+        }
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (x >= 0) {
+        if (x <= 255) {
+            if (r != x) { abort; }
+        }
+    }
+    return 0;
+}

@@ -1,0 +1,107 @@
+{
+  "started_utc": "2026-12-22T09:37:19.111894+00:00",
+  "seal_sha256": "0bfb811bf2df1387dda9ef25b5510e81348c4052c86456839b73487122f7018d",
+  "dependencies": {
+    "extensions/review_v1/E1/generator.py": "0d8a92d0c3b748d5e75a1b4fa9e0b52000f10038e0678b648ed6cb09e8607fcb",
+    "extensions/review_v1/E1/oracle.py": "a64ec4962ea6b733c5965d37b83ac219bfb84908b5cb5a512261f0c1b5537e39",
+    "extensions/review_v1/E1/predict.py": "b7851ab666d824523e18a3a250795871da13cf2c0aff5f914ffabfd6ef5748e6",
+    "extensions/review_v1/E1/scan.py": "8d6e292f7ebf18ff6195770baf2123726dc06923a3cae6e7afebf89b2e9fc483",
+    "analysis_runs.py": "0cc95a492e1d2526356096efe766fce104180dc29c2b38d4b27cbb45226279fa",
+    "dataset.py": "135a8fabca14f4845e76b01bd4234b4a7026af0b96fbd0b4a32f250773706305",
+    "build.py": "2d20b5e6515ed560358aaef66f7b1560138ec3465546222f5e6b6bcdba47602d",
+    "trace.hpp": "1a34ceb5f31764b1760a65b349d28d864960875a2f79591c8a2309ca9d3e5cff",
+    "out/build/solver_trace.cpp": "054d6b1d0da0bab32cbdabec5e03017f66e8a462928e3a1e17bd0cb666131ece",
+    "out/build/fdulang.json": "f3063ce6102e87f3f67cb79e3128ce5636997f09756f2dffc44f43df7d1c6d08",
+    "out/build/trace.json": "c77fc34a7bd38d11a1877d3474951fbda8ae1867a00277a23ab0a05e3566b8f8",
+    "out/holdout/summary.json": "9bd2a0c92a80da09c7604bac6da54e6d09f82c0f5b21fa868cd55d288196722a",
+    "design.json": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "fdulang": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "trace": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3"
+  },
+  "python": "3.13.18",
+  "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "compilers": {
+    "fdulang": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+    "trace": "Apple clang version 17.0.0 (clang-1700.0.13.5)"
+  },
+  "flags": {
+    "fdulang": [
+      "-std=c++17",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic"
+    ],
+    "trace": [
+      "-std=c++17",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic"
+    ]
+  },
+  "jobs": 4,
+  "inputs": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    -2147483648,
+    -5,
+    5,
+    2147483647
+  ],
+  "params": {
+    "domain": "octagon",
+    "mode": "inter",
+    "k": 1,
+    "widen_delay": 2,
+    "max_contexts": 10000,
+    "max_iterations": 1000000
+  },
+  "shuffle_seeds": [
+    20261221,
+    20261222
+  ],
+  "trace_seed": 20261221,
+  "selection": {
+    "family": "F8",
+    "layout": "points",
+    "split": "holdout",
+    "unblinded": true,
+    "seeds": [
+      "F8_points_z_plus_c_2",
+      "F8_points_z_plus_c_5",
+      "F8_points_z_minus_c_2",
+      "F8_points_z_minus_c_5",
+      "F8_points_c_minus_z_2",
+      "F8_points_c_minus_z_5"
+    ],
+    "deltas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "a": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "b": [
+      0,
+      1,
+      4
+    ]
+  }
+}

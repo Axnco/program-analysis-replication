@@ -1,0 +1,292 @@
+{
+  "semantics": {
+    "normal": 17280,
+    "q_pos": 7680
+  },
+  "dev": {
+    "runs": 19200,
+    "quartets": 5760,
+    "patterns": {
+      "0001": 48,
+      "0000": 276,
+      "0011": 252
+    },
+    "eligible": 324,
+    "without_B4": [
+      24,
+      252
+    ],
+    "common_k12": [
+      324,
+      48,
+      24
+    ],
+    "transitions": {
+      "0001>0000": 24,
+      "0000>0000": 276,
+      "0011>0001": 60,
+      "0001>0001": 24,
+      "0011>0000": 30,
+      "0011>0011": 162
+    },
+    "by_pair": {
+      "A1B1": 12,
+      "A1B4": 12,
+      "A2B1": 12,
+      "A2B4": 12
+    },
+    "by_layout": {
+      "points": 48
+    },
+    "positive_seeds": 12,
+    "repairs": {
+      "k2_B1": 12,
+      "k3_B1": 24,
+      "k4_B1": 24,
+      "local_B1": 24,
+      "k2_B4": 12,
+      "k3_B4": 24,
+      "k4_B4": 24
+    },
+    "introduced": 0,
+    "fn": 0
+  },
+  "holdout": {
+    "runs": 19200,
+    "quartets": 5760,
+    "patterns": {
+      "0001": 96,
+      "0000": 192,
+      "0011": 288
+    },
+    "eligible": 288,
+    "without_B4": [
+      48,
+      216
+    ],
+    "common_k12": [
+      288,
+      96,
+      48
+    ],
+    "transitions": {
+      "0001>0000": 48,
+      "0000>0000": 192,
+      "0011>0001": 48,
+      "0001>0001": 48,
+      "0011>0000": 24,
+      "0011>0011": 216
+    },
+    "by_pair": {
+      "A1B1": 24,
+      "A1B4": 24,
+      "A2B1": 24,
+      "A2B4": 24
+    },
+    "by_layout": {
+      "points": 96
+    },
+    "positive_seeds": 24,
+    "repairs": {
+      "k2_B1": 24,
+      "k3_B1": 48,
+      "k4_B1": 48,
+      "local_B1": 48,
+      "k2_B4": 24,
+      "k3_B4": 48,
+      "k4_B4": 48
+    },
+    "introduced": 0,
+    "fn": 0
+  },
+  "ranking": {
+    "status": {
+      "code": {
+        "http_502": 1,
+        "http_429": 19,
+        "valid": 124
+      },
+      "state": {
+        "valid": 121,
+        "http_429": 22,
+        "ReadTimeout": 1
+      }
+    },
+    "usage": {
+      "code": {
+        "requests": 144,
+        "reported": 124,
+        "input": 134423,
+        "visible": 3472,
+        "reasoning": 110093,
+        "median_all_ms": 18239.041187567636,
+        "median_reported_ms": 17564.05027094297,
+        "under_total": 0
+      },
+      "state": {
+        "requests": 144,
+        "reported": 121,
+        "input": 190639,
+        "visible": 3345,
+        "reasoning": 82378,
+        "median_all_ms": 15760.713437572122,
+        "median_reported_ms": 14714.055499993265,
+        "under_total": 8
+      }
+    },
+    "formal": {
+      "requests": 288,
+      "reported": 245,
+      "input": 325062,
+      "visible": 6817,
+      "reasoning": 192471,
+      "median_all_ms": 17325.983145623468,
+      "median_reported_ms": 16488.667416851968,
+      "under_total": 8
+    },
+    "pilot_and_formal": {
+      "requests": 304,
+      "reported": 261,
+      "input": 346398,
+      "visible": 7301,
+      "reasoning": 203818,
+      "median_all_ms": 17120.06558314897,
+      "median_reported_ms": 16359.663417097181,
+      "under_total": 8
+    },
+    "paired_valid_only": {
+      "valid_pairs": 102,
+      "distinct_seeds": 46,
+      "positive_pairs": 50,
+      "hits": {
+        "state": 97,
+        "code": 95,
+        "mechanism": 100
+      },
+      "win_tie_loss": {
+        "code": [
+          5,
+          94,
+          3
+        ],
+        "mechanism": [
+          0,
+          99,
+          3
+        ]
+      }
+    },
+    "all_rounds": {
+      "valid_pairs": 144,
+      "distinct_seeds": 48,
+      "positive_pairs": 72,
+      "hits": {
+        "state": 114,
+        "code": 118,
+        "mechanism": 144
+      },
+      "win_tie_loss": {
+        "code": [
+          14,
+          115,
+          15
+        ],
+        "mechanism": [
+          0,
+          127,
+          17
+        ]
+      }
+    },
+    "families": {
+      "F5": {
+        "valid_pairs": 23,
+        "distinct_seeds": 11,
+        "positive_pairs": 12,
+        "hits": {
+          "state": 23,
+          "code": 21,
+          "mechanism": 24
+        },
+        "win_tie_loss": {
+          "code": [
+            3,
+            19,
+            1
+          ],
+          "mechanism": [
+            0,
+            22,
+            1
+          ]
+        }
+      },
+      "F6": {
+        "valid_pairs": 23,
+        "distinct_seeds": 11,
+        "positive_pairs": 12,
+        "hits": {
+          "state": 23,
+          "code": 24,
+          "mechanism": 24
+        },
+        "win_tie_loss": {
+          "code": [
+            0,
+            22,
+            1
+          ],
+          "mechanism": [
+            0,
+            22,
+            1
+          ]
+        }
+      },
+      "F7": {
+        "valid_pairs": 27,
+        "distinct_seeds": 12,
+        "positive_pairs": 12,
+        "hits": {
+          "state": 24,
+          "code": 23,
+          "mechanism": 24
+        },
+        "win_tie_loss": {
+          "code": [
+            1,
+            26,
+            0
+          ],
+          "mechanism": [
+            0,
+            27,
+            0
+          ]
+        }
+      },
+      "F8": {
+        "valid_pairs": 29,
+        "distinct_seeds": 12,
+        "positive_pairs": 14,
+        "hits": {
+          "state": 27,
+          "code": 27,
+          "mechanism": 28
+        },
+        "win_tie_loss": {
+          "code": [
+            1,
+            27,
+            1
+          ],
+          "mechanism": [
+            0,
+            28,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

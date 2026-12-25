@@ -1,0 +1,254 @@
+{
+  "status": "passed",
+  "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+  "design_sha256": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+  "script_sha256": "5c6c4f3506e49ef86d6baa4ba21579076c51e21a6de22b885d9a24fbc92bdf96",
+  "projects": [
+    "ffmpeg",
+    "stb",
+    "webp"
+  ],
+  "build": {
+    "cc": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "cxx": "Apple clang version 17.0.0 (clang-1700.0.13.5)\nTarget: arm64-apple-darwin24.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "cflags": [
+      "-std=c11",
+      "-O2"
+    ],
+    "cxxflags": [
+      "-std=c++17",
+      "-O2"
+    ],
+    "course": {
+      "frontend.cpp": "fda6704e42f3f471a87a6c32c07727d4869d83bf516aba2aa52fd2abf0215e72",
+      "ir.cpp": "b546fc046201d58e7bda23ff82fa30fd7394301da1904b0336be4512f8691608",
+      "runtime.cpp": "8f3ebbfb6c9c1e04a9a58c0cc44a5538aa88ee6c10f20740812121018a9350f6"
+    },
+    "runner_sha256": "2d4b80a0b0cfa34f94be8633715ccb8f102be8a67b5daa79bab8633a0117d97b",
+    "grid_sha256": "921cdd96e5c219d568dfd23cf9a37c24d25d83ecffe7bf2c1fde935f115e5837"
+  },
+  "versions": 12,
+  "input_triples_per_kernel": 16777216,
+  "differential_checks": 201326592,
+  "mismatches": 0,
+  "analyses": 240,
+  "missed_positive": 0,
+  "primary": [
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_lower",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_upper",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_lower",
+      "reachable": 0,
+      "pattern": "0111",
+      "P": "0",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_upper",
+      "reachable": 0,
+      "pattern": "0111",
+      "P": "0",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "flat",
+      "reachable": 0,
+      "pattern": "0111",
+      "P": "0",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "ffmpeg",
+      "domain": "octagon",
+      "k": 1,
+      "query": "zero",
+      "reachable": 1,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_lower",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_upper",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_lower",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_upper",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "flat",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "stb",
+      "domain": "octagon",
+      "k": 1,
+      "query": "zero",
+      "reachable": 1,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_lower",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "byte_upper",
+      "reachable": 0,
+      "pattern": "0000",
+      "P": "0",
+      "A": "0",
+      "B": "0",
+      "AB": "0"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_lower",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "ordered_upper",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "flat",
+      "reachable": 0,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    },
+    {
+      "project": "webp",
+      "domain": "octagon",
+      "k": 1,
+      "query": "zero",
+      "reachable": 1,
+      "pattern": "1111",
+      "P": "1",
+      "A": "1",
+      "B": "1",
+      "AB": "1"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "original_solver_trace_sha256": "054d6b1d0da0bab32cbdabec5e03017f66e8a462928e3a1e17bd0cb666131ece",
+  "generated_solver_trace_sha256": "5089265b84c9e72d7a0a124ba67abb06ff82304a1f838ae84a0d8290c2a273f0",
+  "generated_binary_sha256": "8f9ae386d2b82f7d64a876d8a7a6ecf5acfb2d1dab60ec5c8c488cc162a660d9",
+  "generated_source": "<original-experiment-root>/tmp/kernel-trace.zbybom_s/solver_trace_kernel.cpp",
+  "temporary_build_root": "<original-experiment-root>/tmp/kernel-trace.zbybom_s",
+  "runner_sha256": "d4b09f2f57c88b2a1b2b672fe43757fff5b128355ecb8496959e89f7bf989b7f"
+}

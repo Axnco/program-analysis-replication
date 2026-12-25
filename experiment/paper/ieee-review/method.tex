@@ -1,0 +1,131 @@
+\section{Four-Version Comparison and Experimental Design}\label{sec:method}
+\subsection{Analyzer and Unit of Observation}
+We use the \fd{} language, interpreter, and interprocedural solver supplied with the course~\cite{FDULang}. The language passes arguments by value and checks signed 32-bit arithmetic for overflow. The analyzer computes a fixed point over program nodes and reports potentially reachable \texttt{abort} sites. We track the reachability of the same logical assertion across versions. When line numbers change, we match the assertion by its syntactic position and source offset.
+
+Call strings encode interprocedural contexts as sequences of call sites~\cite{Sharir1981}. Our analyzer merges states that share an entry key consisting of the function name and the last $k$ static call sites. The octagon implementation can preserve a constant offset when adding or subtracting a literal. For general addition and subtraction of two variables, it propagates primarily interval bounds. A function return conveys only a scalar range. These last two choices are specific to this solver.
+
+\lead{Call-site suffix lemma.}Consider two nonrecursive paths to the same function with call-site sequences $u\,i\,w$ and $v\,j\,w$, where $i\ne j$ and the common suffix has length $d=|w|$. If no other mechanism has already merged the paths, their entry keys coincide if and only if $k\le d$.
+\begin{IEEEproof}
+For $k\le d$, both retained sequences lie entirely within $w$ and are empty when $k=0$. For $k\ge d+1$, the $(d+1)$st sites from the right are $i$ and $j$, respectively. Both sequences retain this position even if one is shorter than $k$, so the keys differ.
+\end{IEEEproof}
+The lemma establishes only when the keys differ. Each context may still contain several argument values, and a return may still discard relations between variables.
+
+\subsection{Program Families and Transformations}
+Each seed reads an integer $s$ and proceeds only if $-4\le s\le4$. The branches for $s<0$ and $s\ge0$ call the same function at distinct sites. In the point layout, the sites pass $-3$ and $2$, respectively. In the range layout, both pass $s$. Given the formal parameter $x$, the callee computes $z$ as in \tab{families} and assigns $y=E(z)$. Each expression is paired with a check on the corresponding quantity $D$,
+\begin{equation}
+(E(z),D)\in\{(z+c,y-z),\ (z-c,z-y),\ (c-z,y+z)\}.
+\label{eq:forms}
+\end{equation}
+where $c\in\{2,5\}$. By default, the target error site $Q^-$ is reached if $D\ne c$. Family F7 substitutes $t=y+2$ for $y$ in $D$, changing the three target constants to $c+2,c-2,c+2$, respectively. F8 checks only an upper bound and signals an error if $D>c+2$. Every family includes a reachable monitor point $Q^+$ after the target. It fires when $y$ equals its witness value for $s=2$.
+
+\begin{table}[t]
+\caption{Development families F1--F4 and held-out families F5--F8}
+\label{tab:families}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Family & Computation of $z$ & Distinguishing feature\\
+\midrule
+F1 & $x$ & Direct assignment\\
+F2 & $|x|$ & Branch join\\
+F3 & Call to $g(x)$ & Existing scalar return\\
+F4 & $1$ & Independent of input\\
+\midrule
+F5 & $x-1$ & Helper checks $(z,y)$\\
+F6 & $\min(1,\max(-1,x))$ & Piecewise clamping\\
+F7 & $x$ & Check on shifted $t$\\
+F8 & Inline $g(x)$ & Upper bound only\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright
+The function $g(x)$ yields $x+1$ for $x<0$ and $x-1$ otherwise.
+\end{table}
+
+Crossing two layouts, three expressions, and two constants yields 12 seeds per family. We used F1--F4 for debugging and formulating hypotheses about precision loss. We held out the structurally distinct families F5--F8 and kept all versions of a seed in the same split. Replacing numbers with placeholders and renaming identifiers in order of appearance yielded 1{,}080 distinct lexical structures. None occurred in both splits.
+
+\lead{Call transformations $A$.}The two branches share one forwarding function in A1 and a chain of two shared forwarding functions in A2. A3 uses a separate wrapper for each branch at the same depth as the single shared wrapper. The common call-site suffixes have lengths 1, 2, and 0, respectively. At $k=1$, the comparison of A1 with A3 isolates the effect of call-site sharing at fixed wrapper depth.
+
+\lead{Assignment transformations $B$.}B1 stores the literal $c$ in a local variable $h$. B2 copies $u=z$ before evaluating $E(u)$. B3 extracts $E$ into a pure function that returns the result. B4 computes $h=z+z$ and $u=h-z$ before evaluating $E(u)$. A0 and B0 denote identity transformations. Each seed has $4\times5=20$ versions, comprising the original, seven individual transformations, and twelve compositions. The two transformation classes modify disjoint syntactic sites. The generator checks that applying them in either order yields byte-identical source code.
+
+\subsection{Semantic Equivalence and Ground Truth}
+For inputs outside $[-4,4]$, the same guard terminates every version after one read. Within the domain, $|z|\le5$ implies $|z+z|\le10$, $|E(z)|\le10$, and $|t|\le12$. Both intermediate results in B4 are representable, so $(z+z)-z=z$ holds throughout the domain. Wrappers only forward arguments, helper functions have no side effects, and fresh locals avoid name clashes. Thus all versions preserve the values at each check, input consumption, termination category, and identity of the first assertion triggered. This argument relies on the input bounds and does not extend directly to arbitrary machine integers.
+
+We cross-checked an independent interpreter against the course interpreter on all nine in-domain inputs, $-5$, $5$, and the two integer extrema. Of $1{,}920\times13=24{,}960$ concrete executions, 17{,}280 terminated normally, 7{,}680 reached $Q^+$, and none reached $Q^-$. The four out-of-domain inputs serve as boundary checks. The shared entry guard establishes equivalence for all out-of-domain inputs.
+
+\subsection{Warning Patterns and Metrics}
+For each seed and transformation pair, let $P,A,B,AB$ denote the original, the call-only version, the assignment-only version, and the composition, respectively. Set $f(V)=1$ if the analyzer reports $Q^-$ in version $V$ and $f(V)=0$ otherwise. Concatenating the bits in the order $P,A,B,AB$ gives a four-bit pattern. In \pattern{0000}, all four versions are free of false positives. In \hit{}, only the composition raises a false positive. In \pattern{0011}, both $B$ and $AB$ do so. We include a quadruple only if all four analyses succeed, repeated runs agree, and all versions report $Q^+$.
+
+\lead{Composition-only false positives.}Let $N_g(b)$ count quadruples with pattern $b$ in family $g$. A quadruple is eligible for a composition-only false positive if $f(P)=f(A)=f(B)=0$. Our primary metric is the unweighted mean of the conditional rates $r_g$ across held-out families for which the rate is defined, where
+\begin{equation}
+r_g=\frac{N_g(0001)}
+ {N_g(0000)+N_g(0001)}.
+\label{eq:rate}
+\end{equation}
+A zero denominator leaves the rate undefined. We also report the pooled rate, the rate when only the original must be free of false positives, and paired results for quadruples eligible under both configurations. Because several compositions may reuse a single transformation, we count its individual effects by seed.
+
+Eligibility also clarifies the interaction contrast $I=f(AB)-f(A)-f(B)+f(P)$. Among eligible quadruples, $I=1$ is equivalent to \hit{}. Without this restriction, \pattern{1000} also gives $I=1$, although each transformation independently removes the original false positive. A positive contrast alone cannot distinguish the two behaviors.
+
+\subsection{Analysis Settings and Blinding Protocol}
+We built the solver on arm64 macOS with Apple Clang 17, C++17, and \texttt{-O2}. We evaluated the interval and octagon domains at $k=0,\ldots,4$, with a widening delay of 2 and a 10-second timeout per run. We designated the octagon domain at $k=1$ as the primary configuration in advance. We ran each configuration twice independently, shuffling the program order with a fixed random seed. All 276 regression checks on 46 course programs reproduced the reference warnings.
+
+On the held-out set, we first analyzed the originals and individual transformations under the primary configuration. We then froze all candidate rankings and response summaries before analyzing every composition. This procedure kept composition warnings hidden from the ranking methods while retaining exhaustive coverage in the main experiment.
+
+\subsection{Diagnosing Precision Loss and Testing Interventions}\label{sec:diagnose}
+Algorithm~\ref{alg:diagnose} identifies the versions that raise false positives, then traces argument merging at function entry and loss of relations at assignments and returns. Each intervention is evaluated against the baseline on the same program and assertion.
+
+% The procedure floats independently of the two-column results figure.
+\newcounter{diagnosticline}[algorithm]
+\newcommand{\diagnosticstep}[2][0]{%
+  \par\begingroup\stepcounter{diagnosticline}%
+  \leftskip=1.7em\relax\hangindent=#1em\relax
+  \noindent\llap{\footnotesize\arabic{diagnosticline}\enspace}%
+  \hspace*{#1em}#2\par\endgroup
+}
+\begin{algorithm}[!tbp]
+\caption{Four-version diagnosis and intervention}\label{alg:diagnose}
+\small\raggedright
+\textbf{Input:} versions $P,A,B,AB$, target $Q^-$, monitor $Q^+$, baseline configuration, and validation record.\par
+\textbf{Output:} warning class, suspected site of precision loss, and retest log for each version and action.\par\smallskip\hrule\smallskip
+\diagnosticstep{\textbf{Validate} the domain, overflow checks, assertion mapping, and concrete behavior of all four versions.}
+\diagnosticstep{\textbf{if} validation fails, safety of $Q^-$ is unconfirmed, any run fails, warnings disagree across runs, or $Q^+$ is missing, \textbf{return} \textsf{InsufficientEvidence}.}
+\diagnosticstep{$b\gets f(P)\,\Vert\,f(A)\,\Vert\,f(B)\,\Vert\,f(AB)$ (concatenation).}
+\diagnosticstep{\textbf{if} $b=\pattern{0000}$, \textbf{return} \textsf{NoFalsePositive}.}
+\diagnosticstep{\textbf{if} $b=\hit$, $T\gets\{AB\}$.}
+\diagnosticstep{\textbf{else if} $f(P)=1$, $T\gets\{P\}$.}
+\diagnosticstep{\textbf{else} $T\gets\{V\in\{A,B\}\mid f(V)=1\}$.}
+\diagnosticstep{\textbf{for each} $V\in T$ \textbf{do}}
+\diagnosticstep[1]{Compare $P$ and $A$ at entry and before assignment. Record suffix length $d$, merged keys, and changes in the width of the interval for $z$.}
+\diagnosticstep[1]{Compare bounds at assignments, returns, and checks in $B$ and $AB$. For $V\in\{A,B\}$, also compare $V$ with $P$.}
+\diagnosticstep[1]{\textbf{for each} action $a$ in \tab{actions} \textbf{do}}
+\diagnosticstep[2]{\textbf{if} the precondition for $a$ fails in $V$, log \textsf{NotApplicable} and \textbf{continue}.}
+\diagnosticstep[2]{Apply only $a$ to the baseline and rerun the analysis for version $V$.}
+\diagnosticstep[2]{\textbf{if} the run fails, log \textsf{RunFailed} and \textbf{continue}.}
+\diagnosticstep[2]{\textbf{if} $Q^+$ is missing in $V$, \textbf{stop attribution} for $V$.}
+\diagnosticstep[2]{\textbf{if} $Q^-$ is reported for version $V$, log \textsf{NotRecovered}, \textbf{else} log \textsf{Recovered}.}
+\diagnosticstep{\textbf{return} the class, suspected site, and log indexed by $(V,a)$.}
+\end{algorithm}
+
+\begin{table}[!tbp]
+\caption{Diagnostic decisions. Several conditions may hold at once.}
+\label{tab:actions}
+\centering
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{.46\columnwidth}>{\raggedright\arraybackslash}p{.48\columnwidth}@{}}
+\toprule
+Observation and precondition & Intervention and retest\\
+\midrule
+A shared suffix merges entry keys and widens the argument interval. &
+Set $k=d+1$. Check whether entries separate and the proof succeeds.\\
+\addlinespace[.45em]
+A variable replacing a literal has a singleton interval. &
+Use constant-offset transfer and check the relational bounds.\\
+\addlinespace[.45em]
+A straight-line segment adds and subtracts the same variable with stable definitions and safe addition. &
+Retain the addition, copy the original variable as the subtraction result, and check $u-z$.\\
+\addlinespace[.45em]
+A pure affine function returns only a scalar range. &
+Restore the affine relation between the result and argument in the caller.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+If the warning persists after the entry contexts separate, we inspect subsequent assignments and returns. If no applicable action restores the proof, we leave the cause unresolved. We report each successful intervention separately. Success establishes only that restoring the information suffices to rule out this false positive. Section~\ref{sec:mechanism} gives a worked example, and Section~\ref{sec:external} compares wrappers of equal depth in FFmpeg.

@@ -1,0 +1,31 @@
+% One node per observed pattern. Edge labels count matched (seed, a, b) keys.
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\footnotesize,>=latex,
+  state/.style={draw,minimum width=52pt,minimum height=20pt,inner sep=2pt},
+  focus/.style={state,fill=black!9,line width=.8pt},
+  count/.style={fill=white,inner xsep=3pt,inner ysep=1pt},
+  flow/.style={->,line width=.65pt},
+  change/.style={->,line width=1.15pt}]
+  \node at (26,129) {$k=1$};
+  \node at (210,129) {$k=2$};
+  \node[state] (L0) at (26,109) {\pattern{0000}\enspace 192};
+  \node[focus] (L1) at (26,66)  {\pattern{0001}\enspace 96};
+  \node[state] (L2) at (26,23)  {\pattern{0011}\enspace 288};
+  \node[state] (R0) at (210,109) {\pattern{0000}\enspace 264};
+  \node[focus] (R1) at (210,66)  {\pattern{0001}\enspace 96};
+  \node[state] (R2) at (210,23)  {\pattern{0011}\enspace 216};
+  % Keep unchanged modes horizontal and separate arrowheads at each target.
+  \draw[flow] (L0.east) -- node[count] {192} (R0.west);
+  \draw[flow] (L1.east) -- node[count] {48} (R1.west);
+  \draw[flow] (L2.east) -- node[count] {216} (R2.west);
+  \draw[change] ([yshift=6pt]L1.east) --
+    node[count] {\textbf{48 (AB proved)}} ([yshift=-6pt]R0.west);
+  \draw[change,dashed] ([yshift=6pt]L2.east) --
+    node[count] {\textbf{48 (B3 proved)}} ([yshift=-6pt]R1.west);
+  % Route the double recovery around both columns, clear of the five other edges.
+  \draw[flow,rounded corners=5pt] (L2.south) -- (26,0) --
+    node[count,pos=.41] {24 (B3 and AB proved)} (251,0) --
+    (251,109) -- (R0.east);
+\end{tikzpicture}%
+}

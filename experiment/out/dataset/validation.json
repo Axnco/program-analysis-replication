@@ -1,0 +1,46 @@
+{
+  "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+  "status": "passed",
+  "inputs": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    -2147483648,
+    -5,
+    5,
+    2147483647
+  ],
+  "dependencies": {
+    "design.json": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "seed_plan.csv": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+    "check_design.py": "44c224b2a81eae9a2f92e9938c9961953bc39b5a103015655ac204f523a18aeb",
+    "generator.py": "5a2ba31ab9323887269323bb4b26a4f60a1cc187c53fe95b6c560af261d7c951",
+    "oracle.py": "1e3cbba35a59b42bebba8c82fa2e965a8d04c5eeb4722d2b99b082dd72226203",
+    "dataset.py": "135a8fabca14f4845e76b01bd4234b4a7026af0b96fbd0b4a32f250773706305"
+  },
+  "seeds": 96,
+  "versions": 1920,
+  "splits": {
+    "dev": 960,
+    "holdout": 960
+  },
+  "source_count": 1920,
+  "structure_count": 1080,
+  "cross_split_shape_collisions": 0,
+  "quartets": 1152,
+  "input_checks": 24960,
+  "outcomes": {
+    "normal": 17280,
+    "q_pos": 7680
+  },
+  "q_pos_witnesses": 1920,
+  "q_neg_reached": 0,
+  "versions_sha256": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+  "executions_sha256": "89ac13964e3f85f965d4f3fc2262f2047c4b3eb0006e7f91dfbe79f22c52e625"
+}

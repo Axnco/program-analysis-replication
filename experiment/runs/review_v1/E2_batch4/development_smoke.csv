@@ -1,0 +1,5 @@
+family,seed,a,b,sha256,baseline_qneg,e2_qneg,e2_qpos
+F1,F1_points_z_plus_c_2,2,4,3e8dd02559b0f1a4e120df7d7b62023d468fd12f85b9b8963bebe316b90b46fe,1,0,1
+F2,F2_points_z_plus_c_2,2,4,ad46b667b9241d6e85cf0d2e756daabe0fa0e5f469dc1440a54b26d68858c14a,1,0,1
+F3,F3_points_z_plus_c_2,2,4,c0315a87d80be478bcff48f9fc7ecb5c4846127f8ec631b5e778d3101b8b2da8,1,0,1
+F4,F4_points_z_plus_c_2,2,4,c4dfb89fffe31c15c64e4aae66afcc1a04c9db16bc043a25a880ad60e5f28f75,0,0,1

@@ -1,0 +1,17 @@
+fn main() {
+    let s = 0;
+    input(s);
+    if (s < -4) { halt; }
+    if (s > 4) { halt; }
+    if (s < 0) { probe(s); } else { probe(s); }
+    halt;
+}
+
+fn probe(x) {
+    let z = x;
+    let h = 5;
+    let y = z - h;
+    if (z - y != 5) { abort; }
+    if (y == -3) { abort; }
+    return 0;
+}

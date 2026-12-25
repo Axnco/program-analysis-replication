@@ -1,0 +1,49 @@
+% Circles denote contexts, not procedures. Bounds use max(r) - min(x).
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\footnotesize,>=stealth,
+  context/.style={circle,draw,fill=white,inner sep=0pt,minimum size=7pt},
+  lower/.style={context,fill=black},
+  rowname/.style={anchor=west,inner sep=0pt},
+  call/.style={->,line width=.45pt},
+  stagearrow/.style={->,line width=.6pt}]
+  \node[rowname] at (0,104) {Variant};
+  \node (base) at (67,104) {$B\,(k=1)$};
+  \node (joint) at (142,104) {$AB\,(k=1)$};
+  \node (longer) at (217,104) {$AB\,(k=2)$};
+  \draw[stagearrow] (base.east) -- node[above,font=\scriptsize] {merge copies} (joint.west);
+  \draw[stagearrow] (joint.east) -- node[above,font=\scriptsize] {extend string} (longer.west);
+  \draw (0,94) -- (245,94);
+  \node[rowname] at (0,81) {Check entry};
+  \node[rowname] at (0,54) {Calc. entry};
+  \foreach \pos in {67,142,217}{
+    \node[context] (left\pos) at (\pos-18,81) {};
+    \node[lower] (mid\pos) at (\pos,81) {};
+    \node[context] (right\pos) at (\pos+18,81) {};
+  }
+  \foreach \pos in {67,217}{
+    \node[context] (lo\pos) at (\pos-18,54) {};
+    \node[lower] (center\pos) at (\pos,54) {};
+    \node[context] (hi\pos) at (\pos+18,54) {};
+    \draw[call] (left\pos) -- (lo\pos);
+    \draw[call] (mid\pos) -- (center\pos);
+    \draw[call] (right\pos) -- (hi\pos);
+  }
+  \node[lower] (shared) at (142,54) {};
+  \draw[call] (left142) -- (shared);
+  \draw[call] (mid142) -- (shared);
+  \draw[call] (right142) -- (shared);
+  \draw[black!50] (0,42) -- (245,42);
+  \node[rowname] at (0,32) {Return};
+  \node[rowname] at (0,18) {$r-x$ bound};
+  \node[rowname] at (0,4) {$r<x$};
+  \foreach \pos in {67,217}{
+    \node at (\pos,32) {$[65,90]$};
+    \node at (\pos,18) {$-7$};
+    \node at (\pos,4) {Proved};
+  }
+  \node at (142,32) {$[0,127]$};
+  \node at (142,18) {$30$};
+  \node at (142,4) {\textbf{False positive}};
+\end{tikzpicture}%
+}

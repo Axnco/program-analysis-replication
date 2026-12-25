@@ -1,0 +1,20 @@
+{
+  "ffmpeg": {
+    "source": "https://github.com/FFmpeg/FFmpeg/blob/b08d7969c550a804a59511c7b83f2dd8cc0499b8/libavcodec/mathops.h#L97-L111",
+    "sha256": "3e312ff2b9bb6d76210cd2df11cd38ffc0af0da17753c813ada196ad0c60e8ff",
+    "symbol": "mid_pred",
+    "license": "LGPL-2.1-or-later"
+  },
+  "stb": {
+    "source": "https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L4738-L4749",
+    "sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+    "symbol": "stbi__paeth",
+    "license": "MIT OR Unlicense"
+  },
+  "webp": {
+    "source": "https://github.com/webmproject/libwebp/blob/a4d7a715337ded4451fec90ff8ce79728e04126c/src/dsp/lossless.c#L42-L53",
+    "sha256": "39e541352ecc874b301b5b00699cc19d4bf5345a977f6f088fe2242ba4b0574b",
+    "symbol": "AddSubtractComponentFull",
+    "license": "BSD-3-Clause"
+  }
+}

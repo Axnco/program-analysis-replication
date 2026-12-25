@@ -1,0 +1,16 @@
+{
+  "finished_utc": "2026-12-23T00:23:22.282095Z",
+  "artifacts": {
+    "registration.json": "f50befa8ae6715b8189153c4149c93a3b74595a26aa6887f99f0bf1dc22b81bb",
+    "manifest.json": "40cf599ecfc9a20996e9133027caa2ca2c2993ce9989c01d46f77d58a08115f5",
+    "concrete.jsonl": "2d85a4f006112e430ea558ffaa8f157d1a0d031d7f47c4b95fca4136dd15d844",
+    "raw_static.jsonl": "8748fc90514f817f27dd81efc13f6620b8922040b67e696f8dd2e02cf8904751",
+    "raw_ab.jsonl": "52810227d4cc709297796dec0e8b96bec0a450637726847cb5b82088a921fbe4",
+    "pre_screening.csv": "c2be49bbbaa1f8c21eb0e348e634c008e66c3adcbd1515cec62ba406d15bdaa0",
+    "pre_ab.csv": "7f033440cb6f0a4953c789d15126cfdf0834c0a2759caed783f52dbfb6df44c0",
+    "screening.csv": "3b51a649074de05ede59dcc91941c9ef3ccb660e45398069878ac7862d4f2087",
+    "quartets.csv": "1c94a00d643330fc0cf0e7ef05ab998883bdceb2693ec1ff2b47a6a6f4b15aad",
+    "pre_ab_seal.json": "db4a0b354af329673442c6350c3941b70f68b8cac92bcf002c3cedd7a9aa3e4e"
+  },
+  "registration_sha256": "f50befa8ae6715b8189153c4149c93a3b74595a26aa6887f99f0bf1dc22b81bb"
+}

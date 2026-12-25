@@ -1,0 +1,17 @@
+{
+  "rows": 288,
+  "counts": {
+    "http_429": 41,
+    "valid": 245,
+    "ReadTimeout": 1,
+    "http_502": 1
+  },
+  "usage_records": 245,
+  "input_tokens": 325062,
+  "visible": 6817,
+  "reasoning": 192471,
+  "over_total_cap": 237,
+  "max_input": 1879,
+  "max_visible": 37,
+  "sha256": "9b13df6ef1b4eb5cd4b897425581b2bb771eb74895c82e53acf92a59ebbb1032"
+}

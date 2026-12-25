@@ -1,0 +1,2 @@
+python -B extensions/review_v1/R1/run_r1.py --phase screen --batch relations_001
+python -B extensions/review_v1/R1/run_r1.py --phase combine --batch relations_001

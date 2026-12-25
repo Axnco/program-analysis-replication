@@ -1,0 +1,40 @@
+\section{Introduction}\label{sec:intro}
+A refactoring can make a static analyzer warn about an assertion it previously proved safe. Abstract interpretation approximates program behavior with computable abstract states~\cite{Cousot1977}. Semantics-preserving transformations can change what these states retain~\cite{Namjoshi2018}. When two rewrites each preserve a proof on their own, how can we diagnose a false positive that appears only in their composition?
+
+\begin{figure}[!b]
+\centering\includegraphics[width=\columnwidth]{example.pdf}
+\caption{Four versions of the same assertion. With the octagon domain and call-string length $k=1$, direct calls yield two distinct entry contexts (two keys). A shared forwarder gives both calls the same final call site, merging the contexts into one (one key). Each cell shows the abstract intervals at the assertion, with semicolons separating contexts. Only the composition (bottom right) yields a false positive because the analyzer cannot prove $y-z=2$.}
+\label{fig:example}
+\end{figure}
+
+\fig{example} illustrates the interaction with a small example. The caller passes $-3$ on one branch and $2$ on the other. The callee assigns the argument to $z$, computes $y=z+2$, and calls \texttt{abort} if $y-z\ne2$. The analyzer can rule out this branch in either of two ways. It can propagate the exact value from each call site separately or retain the equality $y-z=2$. Routing both calls through a shared forwarder merges their contexts under short call strings, but the literal offset still lets the analyzer retain the equality. If the only change is to replace the literal with a local variable $h$, singleton values in each context suffice to prove the equality even when the general addition transfer function computes only intervals.
+
+With both rewrites in place, the solver retains only $z\in[-3,2]$ and $y\in[-1,4]$. The upper bound on $y-z$ becomes $4-(-3)=7$. The values $4$ and $-3$ come from different calls and never occur together in a concrete execution. The warnings for the original program and the two individual rewrites give no direct indication of this interaction.
+
+Prior work tests analyzers on semantically equivalent inputs~\cite{Zhang2023}. We compare each rewrite with its composition to distinguish new false positives from persistent warnings.
+
+\smallskip
+\noindent\begin{minipage}{\columnwidth}
+\begin{itemize}[nosep]
+\item \textbf{RQ1} Which individual transformations introduce false positives?
+\item \textbf{RQ2} How often does composition break a proof that both transformations preserve individually?
+\item \textbf{RQ3} Can entry states and local relations explain precision loss, predict false positives, and guide proof recovery?
+\item \textbf{RQ4} With a fixed budget, can a language model given abstract states find more composition-only false positives than a source-only model or deterministic rules?
+\end{itemize}
+\end{minipage}\par
+\smallskip
+
+We use a four-version criterion to identify interactions and test separate hypotheses about context merging at procedure entry and the loss of local relations. For two assignment rewrites, we derive error bounds from traces of the individual transformations and test the predicted thresholds. After unblinding the held-out results, we designed an additional intervention to preserve the local relation in B4. A control with wrappers of equal depth tests when changing only the calling context suffices to recover a proof.
+
+Synthetic programs let us control exact equalities between variables. Safety properties in real computations may require only weaker bounds. We first test byte bounds and input--output relations in three image-processing functions. We then study four open-source functions with piecewise computations to determine which relations follow from the return range of each input segment alone and how refactoring affects those ranges.
+
+\section{Background and Related Work}\label{sec:background}
+\subsection{Program Representation and Analysis Precision}
+Namjoshi and Pavlinovic~\cite{Namjoshi2018} relate changes in analysis precision under program transformations to the bisimulation relations that justify those transformations. van Tonder and Le Goues~\cite{VanTonder2020} reduce false positives by temporarily rewriting the input program. We study when two rewrites that individually preserve a proof can jointly invalidate it in the abstract analysis.
+
+The octagon domain represents constraints of the form $\pm x\pm y\le c$~\cite{Mine2006Octagon}. For example, $y-z=2$ is equivalent to the conjunction of $y-z\le2$ and $z-y\le-2$. Even when the domain can express both bounds, its transfer functions may fail to derive them from some equivalent expressions. Min\'{e}~\cite{Mine2006Symbolic} studies how symbolic information can improve the precision of numerical abstractions. Heo et al.~\cite{Heo2017} selectively combine context sensitivity with the octagon domain. Lee et al.~\cite{Lee2020} trace the sources of precision loss in static analysis. These studies motivate our choice to inspect abstract states at procedure entries, assignments, and the final assertion and to test our explanations through local interventions.
+
+\subsection{Analyzer Testing and Transformation Selection}
+Metamorphic testing checks software against expected relations between the results for original and transformed inputs~\cite{Segura2016}. Researchers have tested implementations of numerical abstract domains~\cite{Bugariu2018}, used differential testing to detect soundness and precision issues in analyzers~\cite{Klinger2019}, and constructed tests around the reachability of error locations~\cite{Kaindlstorfer2024}. The closest work, Statfier~\cite{Zhang2023}, uses semantics-preserving transformations to expand analyzer test suites. We establish ground truth by independently checking concrete semantics, compare warnings at the same assertion, and record the results for the original program, both individual transformations, and their composition. A sound conservative analysis can produce false positives, so a loss of precision alone does not establish unsoundness.
+
+Qiu et al.~\cite{Qiu2022} study the fault-detection capability of composite metamorphic relations. Srinivasan and Kanewala~\cite{Srinivasan2022} prioritize metamorphic relations using historical fault and coverage data. Our ranking objective is to find as many false positives unique to a composition as possible. Prior work uses language models for control-flow analysis~\cite{Wei2025}. In our study, the model only ranks candidates. It cannot modify programs, judge semantic equivalence, or assign ground-truth labels.

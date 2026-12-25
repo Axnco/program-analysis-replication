@@ -1,0 +1,55 @@
+// Adapted from nothings/stb 21866938dc8288aec83f31bb02e655a0d3847cd7 stb_image.h L4738-4749 (stbi__paeth).
+// SPDX-License-Identifier: MIT OR Unlicense
+// Experimental harness and FDULang translation. See external/README.md.
+fn main() {
+    let a = 0; let b = 0; let c = 0;
+    input(a); input(b); input(c);
+    if (a < 0) { halt; }
+    if (a > 255) { halt; }
+    if (b < 0) { halt; }
+    if (b > 255) { halt; }
+    if (c < 0) { halt; }
+    if (c > 255) { halt; }
+    if (a <= b) {
+        shared(a, b, c);
+    } else {
+        shared(a, b, c);
+    }
+    return 0;
+}
+
+fn shared(a, b, c) { return probe(a, b, c); }
+
+fn predict(a, b, c) {
+    let thresh = c + c + c - (a + b);
+    let lo = b;
+    let hi = a;
+    if (a < b) { lo = a; hi = b; }
+    let t0 = c;
+    if (hi <= thresh) { t0 = lo; }
+    let r = t0;
+    if (thresh <= lo) { r = hi; }
+    return r;
+}
+
+fn probe(a, b, c) {
+    let r = predict(a, b, c);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < 0) { abort; }
+    if (r > 255) { abort; }
+    if (a <= c) {
+        if (c <= b) {
+            if (r < a) { abort; }
+            if (r > b) { abort; }
+        }
+    }
+    if (a == b) {
+        if (b == c) {
+            if (r != a) { abort; }
+        }
+    }
+    if (r == 0) { abort; }
+    return 0;
+}

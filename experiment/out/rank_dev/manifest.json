@@ -1,0 +1,47 @@
+{
+  "split": "dev",
+  "stage": "non_model_orders_only",
+  "seeds": 48,
+  "primary_seeds": 48,
+  "eligible": 324,
+  "sizes": {
+    "9": 12,
+    "3": 24,
+    "12": 12
+  },
+  "shuffle_seeds": [
+    2251,
+    2252,
+    2253
+  ],
+  "methods": [
+    "diversity",
+    "history",
+    "mechanism"
+  ],
+  "random_orders_per_seed": 1000,
+  "model_arms_permitted": true,
+  "history": "leave-one-family-out",
+  "wall": {
+    "limit_ms": 94.63251050000122,
+    "full20_ms": 162.11067675000052,
+    "measure": "sum of two-round per-file medians, concurrent workers, descriptive only"
+  },
+  "inputs": {
+    "config": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "seeds": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+    "rules": "ff472946e8feab638fbebcadd78c569811ebb179de60b10f01011a807756cd96",
+    "ranking": "8ec3696fcffa170fd3bdc565f6c4fb9aa4092c287d6858353b9961fbdf5dd227",
+    "singles": "2ec69476fda5c2bab342e00a584c18c8424b5ff60a410a7118856610f7183df7",
+    "dev_quartets": "b25db333b863a2f4f7ce4194bd5e7ebe24213f7494e6708647d0a2be5d8d4962",
+    "calibration": "bd82e82c99a870bd21ba119ccef88bb60c72d85bc7a082bde8d4b0e94ad5348e",
+    "protocol": "09519bc4879db177f678bbc1331675ebd0fc3cb21ff01a18ac5955ce9eb2ac00",
+    "versions": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207"
+  },
+  "files": {
+    "features.csv": "ca24c097cdca1493f722bd073903272b9def26e606a76dc161bf0653f0c2e54b",
+    "pool.csv": "25cc39bd2d04cab20b021c8de76fc64ee47c95ccba8c938991766604c1bb0618",
+    "random.jsonl": "25d1c6df0d701cb862dadea5eafbe1ce707d41ac429ea4461aa72d3c5bc65df5",
+    "rankings.jsonl": "ef71f4ba8deb29f51aebe7756765e23c4f87a8131745d5d76a45371dbb374121"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "group": "1b6ec7805465",
+  "arm": "state",
+  "request_sha256": "cb0cd8046de4f7434e1ad96db808d0b462808db26f722e2414282e614db9d939",
+  "config_sha256": "e73d3d099663bb5ffd185cca9ab696612c37f2a136c3acacc14000f05d0e16ba",
+  "input_tokens": 1364,
+  "estimated_input": 1364,
+  "output_tokens": 0,
+  "usage_reported": false,
+  "attempts": 1,
+  "cost": null,
+  "wall_ms": 30296.023041009903,
+  "prepare_ms": 1.026500016450882,
+  "text": "",
+  "error": "http_429",
+  "status": 429,
+  "started": "2026-12-22T00:45:05.621546+00:00",
+  "body_sha256": "006bfd39fa9027695fa5aa2d8af87cb372029d509210c5810bc1ce8f4e989915",
+  "hints": [],
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

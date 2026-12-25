@@ -1,0 +1,10 @@
+name: fdulang-paper
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - python-dotenv=1.2.1
+  - httpx=0.28.1
+  - pip:
+      - tiktoken==0.14.0

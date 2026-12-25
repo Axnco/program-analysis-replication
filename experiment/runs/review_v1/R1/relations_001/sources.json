@@ -1,0 +1,78 @@
+{
+  "curl": {
+    "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/lib/strcase.c#L31-L75",
+    "sha256": "bffeded001b589634623afecb484f7eb874e86ecf8be51f69d615ec48b5460d0",
+    "symbol": "Curl_raw_toupper",
+    "license": "curl",
+    "license_file": "curl/COPYING",
+    "lines": [
+      31,
+      75
+    ],
+    "input_domain": "0..127",
+    "native_calls": "strcase.c:95,122,131,155",
+    "adaptation": "Extracted touppermap and Curl_raw_toupper only. Input is restricted to 7-bit ASCII, so C char signedness cannot alter the returned value.",
+    "files": {
+      "curl/strcase.c": "bffeded001b589634623afecb484f7eb874e86ecf8be51f69d615ec48b5460d0",
+      "curl/COPYING": "e18f1989333b70044b2adfb7dc2f905d0119dbdcac3bc9f4bc9d540e3a29de5b"
+    }
+  },
+  "lua": {
+    "source": "https://github.com/lua/lua/blob/1ab3208a1fceb12fca8f24ba57d6e13c5bff15e3/lobject.c#L135-L138",
+    "sha256": "7a9748e38c52e45bc468cae74ccea08b98f8c53a523c1b0f9a117e5cf162c921",
+    "symbol": "luaO_hexavalue",
+    "license": "MIT",
+    "license_file": "lua/lua.h",
+    "lines": [
+      135,
+      138
+    ],
+    "input_domain": "48..57,65..70,97..102",
+    "native_calls": "lobject.c:187,286",
+    "adaptation": "The function body is extracted verbatim. The snapshot's lctype.h ASCII table branch is checked for these valid ASCII inputs. The adapter uses the equivalent ASCII predicates for lisdigit and ltolower instead of importing Lua's full runtime table.",
+    "files": {
+      "lua/lobject.c": "7a9748e38c52e45bc468cae74ccea08b98f8c53a523c1b0f9a117e5cf162c921",
+      "lua/lctype.h": "c800311872ecba642f6d013b290eda83ba6cd8df8061e25cdca1dd4adcbed8b5",
+      "lua/lua.h": "341014ee8b49570fc01c1fb2afc6a7decc853525636c74e7a6a9507a933aa62e",
+      "lua/README.md": "d23618a2b36f7bf84a7c2b2eaac2d35d5b44e2fe962a2666b5dd36826b88d0b4"
+    }
+  },
+  "uv": {
+    "source": "https://github.com/libuv/libuv/blob/8fb9cb919489a48880680a56ecff6a7dfb4504/src/unix/core.c#L1423-L1426",
+    "sha256": "51f787d903487bdc30859dacf41c35053da68528bf09cf8109c61663e4f11183",
+    "symbol": "uv_translate_sys_error",
+    "license": "MIT",
+    "license_file": "uv/LICENSE",
+    "lines": [
+      1423,
+      1426
+    ],
+    "input_domain": "-4095..4095",
+    "native_calls": "test/test-error.c:72-79 (Unix and already-negative cases)",
+    "adaptation": "The standalone function has no dependency beyond int. The range includes the documented test values and the finite symmetric experiment domain.",
+    "files": {
+      "uv/core.c": "51f787d903487bdc30859dacf41c35053da68528bf09cf8109c61663e4f11183",
+      "uv/uv-common.c": "c311e17ae0f891c9eba52626adf9ea33a91b7459654eb1c20e56c24d30d6b446",
+      "uv/errno.h": "4242edf790e4569ef349026ab4c6e31093334ee5fc02b16ed7a0d9fbacdffd16",
+      "uv/test-error.c": "5acc81f33be87d3f905dabd85b742f8d86eefc8a57966822a98beb07e802e59f",
+      "uv/LICENSE": "16de0c32b265cb7d46a6d3bd614f259dd4d693a5e26b3407b04aae8d73041f0c"
+    }
+  },
+  "stb": {
+    "source": "https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L2484-L2492",
+    "sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+    "symbol": "stbi__clamp",
+    "license": "MIT OR Unlicense",
+    "license_file": "stb/stb_image.h",
+    "lines": [
+      2484,
+      2492
+    ],
+    "input_domain": "-255..510",
+    "native_calls": "stb_image.h:2583-2590 (JPEG IDCT output)",
+    "adaptation": "The original unsigned-int trick is compiled verbatim with a 32-bit unsigned-int assertion.",
+    "files": {
+      "stb/stb_image.h": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020"
+    }
+  }
+}

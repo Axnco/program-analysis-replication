@@ -1,0 +1,241 @@
+case,property,panel,variant,config,status,fp,q_pos,stable,repeats,reported
+curl,p1,dedup,B,interval:k0,ok,1,1,1,2,A1 A2 A3 A4
+curl,p1,dedup,B,interval:k1,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,interval:k2,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,interval:k3,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,interval:k4,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2 A3 A4
+curl,p1,dedup,B,octagon:k1,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,octagon:k2,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,octagon:k3,ok,1,1,1,2,A1 A2 A4
+curl,p1,dedup,B,octagon:k4,ok,1,1,1,2,A1 A2 A4
+curl,p1,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+curl,p1,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+curl,p2,dedup,B,interval:k0,ok,1,1,1,2,A1 A2 A3 A4
+curl,p2,dedup,B,interval:k1,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,interval:k2,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,interval:k3,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,interval:k4,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2 A3 A4
+curl,p2,dedup,B,octagon:k1,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,octagon:k2,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,octagon:k3,ok,1,1,1,2,A1 A2 A3
+curl,p2,dedup,B,octagon:k4,ok,1,1,1,2,A1 A2 A3
+curl,p2,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+curl,p2,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+curl,p3,dedup,B,interval:k0,ok,1,1,1,2,A1 A3
+curl,p3,dedup,B,interval:k1,ok,0,1,1,2,A1
+curl,p3,dedup,B,interval:k2,ok,0,1,1,2,A1
+curl,p3,dedup,B,interval:k3,ok,0,1,1,2,A1
+curl,p3,dedup,B,interval:k4,ok,0,1,1,2,A1
+curl,p3,dedup,B,octagon:k0,ok,1,1,1,2,A1 A3
+curl,p3,dedup,B,octagon:k1,ok,0,1,1,2,A1
+curl,p3,dedup,B,octagon:k2,ok,0,1,1,2,A1
+curl,p3,dedup,B,octagon:k3,ok,0,1,1,2,A1
+curl,p3,dedup,B,octagon:k4,ok,0,1,1,2,A1
+curl,p3,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+curl,p3,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+curl,p3,wrapper,B,interval:k2,ok,0,1,1,2,A1
+curl,p3,wrapper,B,interval:k3,ok,0,1,1,2,A1
+curl,p3,wrapper,B,interval:k4,ok,0,1,1,2,A1
+curl,p3,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+curl,p3,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+curl,p3,wrapper,B,octagon:k2,ok,0,1,1,2,A1
+curl,p3,wrapper,B,octagon:k3,ok,0,1,1,2,A1
+curl,p3,wrapper,B,octagon:k4,ok,0,1,1,2,A1
+lua,p1,dedup,B,interval:k0,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,interval:k1,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,interval:k2,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,interval:k3,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,interval:k4,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,octagon:k1,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,octagon:k2,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,octagon:k3,ok,1,1,1,2,A1 A2
+lua,p1,dedup,B,octagon:k4,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+lua,p1,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+lua,p2,dedup,B,interval:k0,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,interval:k1,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,interval:k2,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,interval:k3,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,interval:k4,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,octagon:k0,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,octagon:k1,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,octagon:k2,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,octagon:k3,ok,1,1,1,2,A1 A4
+lua,p2,dedup,B,octagon:k4,ok,1,1,1,2,A1 A4
+lua,p2,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+lua,p2,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,interval:k0,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,interval:k1,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,interval:k2,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,interval:k3,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,interval:k4,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,octagon:k1,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,octagon:k2,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,octagon:k3,ok,1,1,1,2,A1 A2
+lua,p3,dedup,B,octagon:k4,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+lua,p3,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+stb,p1,dedup,B,interval:k0,ok,1,1,1,2,A1 A2 A3
+stb,p1,dedup,B,interval:k1,ok,0,1,1,2,A1
+stb,p1,dedup,B,interval:k2,ok,0,1,1,2,A1
+stb,p1,dedup,B,interval:k3,ok,0,1,1,2,A1
+stb,p1,dedup,B,interval:k4,ok,0,1,1,2,A1
+stb,p1,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2
+stb,p1,dedup,B,octagon:k1,ok,0,1,1,2,A1
+stb,p1,dedup,B,octagon:k2,ok,0,1,1,2,A1
+stb,p1,dedup,B,octagon:k3,ok,0,1,1,2,A1
+stb,p1,dedup,B,octagon:k4,ok,0,1,1,2,A1
+stb,p1,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+stb,p1,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+stb,p1,wrapper,B,interval:k2,ok,0,1,1,2,A1
+stb,p1,wrapper,B,interval:k3,ok,0,1,1,2,A1
+stb,p1,wrapper,B,interval:k4,ok,0,1,1,2,A1
+stb,p1,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+stb,p1,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+stb,p1,wrapper,B,octagon:k2,ok,0,1,1,2,A1
+stb,p1,wrapper,B,octagon:k3,ok,0,1,1,2,A1
+stb,p1,wrapper,B,octagon:k4,ok,0,1,1,2,A1
+stb,p2,dedup,B,interval:k0,ok,1,1,1,2,A1 A3 A4
+stb,p2,dedup,B,interval:k1,ok,0,1,1,2,A1
+stb,p2,dedup,B,interval:k2,ok,0,1,1,2,A1
+stb,p2,dedup,B,interval:k3,ok,0,1,1,2,A1
+stb,p2,dedup,B,interval:k4,ok,0,1,1,2,A1
+stb,p2,dedup,B,octagon:k0,ok,1,1,1,2,A1 A4
+stb,p2,dedup,B,octagon:k1,ok,0,1,1,2,A1
+stb,p2,dedup,B,octagon:k2,ok,0,1,1,2,A1
+stb,p2,dedup,B,octagon:k3,ok,0,1,1,2,A1
+stb,p2,dedup,B,octagon:k4,ok,0,1,1,2,A1
+stb,p2,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+stb,p2,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+stb,p2,wrapper,B,interval:k2,ok,0,1,1,2,A1
+stb,p2,wrapper,B,interval:k3,ok,0,1,1,2,A1
+stb,p2,wrapper,B,interval:k4,ok,0,1,1,2,A1
+stb,p2,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+stb,p2,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+stb,p2,wrapper,B,octagon:k2,ok,0,1,1,2,A1
+stb,p2,wrapper,B,octagon:k3,ok,0,1,1,2,A1
+stb,p2,wrapper,B,octagon:k4,ok,0,1,1,2,A1
+stb,p3,dedup,B,interval:k0,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,interval:k1,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,interval:k2,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,interval:k3,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,interval:k4,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,octagon:k0,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,octagon:k1,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,octagon:k2,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,octagon:k3,ok,1,1,1,2,A1 A3
+stb,p3,dedup,B,octagon:k4,ok,1,1,1,2,A1 A3
+stb,p3,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+stb,p3,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,interval:k0,ok,1,1,1,2,A1 A2 A3
+uv,p1,dedup,B,interval:k1,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,interval:k2,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,interval:k3,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,interval:k4,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,octagon:k0,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,octagon:k1,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,octagon:k2,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,octagon:k3,ok,1,1,1,2,A1 A2
+uv,p1,dedup,B,octagon:k4,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+uv,p1,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+uv,p2,dedup,B,interval:k0,ok,1,1,1,2,A1 A2 A3
+uv,p2,dedup,B,interval:k1,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,interval:k2,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,interval:k3,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,interval:k4,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,octagon:k0,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,octagon:k1,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,octagon:k2,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,octagon:k3,ok,1,1,1,2,A1 A3
+uv,p2,dedup,B,octagon:k4,ok,1,1,1,2,A1 A3
+uv,p2,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+uv,p2,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2
+uv,p3,dedup,B,interval:k0,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,interval:k1,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,interval:k2,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,interval:k3,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,interval:k4,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,octagon:k0,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,octagon:k1,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,octagon:k2,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,octagon:k3,ok,1,1,1,2,A1 A3
+uv,p3,dedup,B,octagon:k4,ok,1,1,1,2,A1 A3
+uv,p3,wrapper,B,interval:k0,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,interval:k1,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,interval:k2,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,interval:k3,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,interval:k4,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,octagon:k0,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,octagon:k1,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,octagon:k2,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,octagon:k3,ok,1,1,1,2,A1 A2
+uv,p3,wrapper,B,octagon:k4,ok,1,1,1,2,A1 A2

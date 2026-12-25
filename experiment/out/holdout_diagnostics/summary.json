@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "split": "holdout",
+  "binary_sha256": {
+    "fdulang": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "trace": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3",
+    "singleton": "84314a1d15dbb23274facc935bffb65f662e447f4c9bd80e1d3362f6ec96a2d9",
+    "helper_affine": "050f668be0125a1388ad5307c234532d94e33b172ee95244d0957bc353aba823"
+  },
+  "lock_sha256": "521fb5be6047c027b9be2a4a04654abfcbd07e2a095e8aff5c7946a7fc0c4eb8",
+  "analysis_sha256": "d0c7d855a9e7d8bb114ad0d8421629eeba1f6ac6c1246cc837c12e4c2b712ed2",
+  "versions_sha256": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+  "trace_files": {
+    "singles": 384,
+    "singles_k2": 384,
+    "combined": 1152
+  },
+  "trace_runs": 1920,
+  "trace_mismatches": 0,
+  "intervention_runs": 768,
+  "effects": [
+    {
+      "variant": "helper_affine",
+      "group": "A0",
+      "k": 1,
+      "runs": 48,
+      "before": 48,
+      "after": 0,
+      "restored": 48,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "helper_affine",
+      "group": "A0",
+      "k": 2,
+      "runs": 48,
+      "before": 24,
+      "after": 0,
+      "restored": 24,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "helper_affine",
+      "group": "AB",
+      "k": 1,
+      "runs": 144,
+      "before": 144,
+      "after": 0,
+      "restored": 144,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "helper_affine",
+      "group": "AB",
+      "k": 2,
+      "runs": 144,
+      "before": 120,
+      "after": 0,
+      "restored": 120,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "group": "A0",
+      "k": 1,
+      "runs": 48,
+      "before": 24,
+      "after": 0,
+      "restored": 24,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "group": "A0",
+      "k": 2,
+      "runs": 48,
+      "before": 24,
+      "after": 0,
+      "restored": 24,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "group": "AB",
+      "k": 1,
+      "runs": 144,
+      "before": 120,
+      "after": 0,
+      "restored": 120,
+      "introduced": 0,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "group": "AB",
+      "k": 2,
+      "runs": 144,
+      "before": 96,
+      "after": 0,
+      "restored": 96,
+      "introduced": 0,
+      "fn": 0
+    }
+  ],
+  "recovery": [
+    {
+      "variant": "helper_affine",
+      "group": "A0",
+      "total": 48,
+      "counts": {
+        "either": 24,
+        "local_only": 24
+      },
+      "on_0001": {}
+    },
+    {
+      "variant": "helper_affine",
+      "group": "AB",
+      "total": 144,
+      "counts": {
+        "local_only": 120,
+        "either": 24
+      },
+      "on_0001": {}
+    },
+    {
+      "variant": "singleton",
+      "group": "A0",
+      "total": 48,
+      "counts": {
+        "already_clear": 24,
+        "local_only": 24
+      },
+      "on_0001": {}
+    },
+    {
+      "variant": "singleton",
+      "group": "AB",
+      "total": 144,
+      "counts": {
+        "either": 24,
+        "local_only": 96,
+        "already_clear": 24
+      },
+      "on_0001": {
+        "either": 24,
+        "local_only": 24
+      }
+    }
+  ],
+  "course": [
+    {
+      "variant": "helper_affine",
+      "k": 0,
+      "runs": 46,
+      "tp": 23,
+      "fp": 6,
+      "fn": 0
+    },
+    {
+      "variant": "helper_affine",
+      "k": 1,
+      "runs": 46,
+      "tp": 23,
+      "fp": 5,
+      "fn": 0
+    },
+    {
+      "variant": "helper_affine",
+      "k": 2,
+      "runs": 46,
+      "tp": 23,
+      "fp": 4,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "k": 0,
+      "runs": 46,
+      "tp": 23,
+      "fp": 6,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "k": 1,
+      "runs": 46,
+      "tp": 23,
+      "fp": 5,
+      "fn": 0
+    },
+    {
+      "variant": "singleton",
+      "k": 2,
+      "runs": 46,
+      "tp": 23,
+      "fp": 4,
+      "fn": 0
+    }
+  ],
+  "course_runs": 276
+}

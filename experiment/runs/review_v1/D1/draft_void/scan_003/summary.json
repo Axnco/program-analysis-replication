@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "quartets": 576,
+  "modes": {
+    "0001": 96,
+    "0000": 192,
+    "0011": 288
+  },
+  "results": {
+    "已恢复": 48,
+    "无需动作": 192,
+    "单项已失败": 288,
+    "待核实": 48
+  },
+  "actions": {
+    "increase_k": 96,
+    "single_point": 48,
+    "none": 192,
+    "locate_B_single": 288,
+    "retest_B_single": 288,
+    "e2_relation": 48
+  },
+  "validations": {
+    "已恢复": 144,
+    "不适用": 192,
+    "B单项已失败": 288,
+    "已观察到B单项失败": 288,
+    "待核实": 48
+  },
+  "e2": {
+    "status": "pending",
+    "rows": 48,
+    "note": "Replace 待核实 with E2 measurement after the E2 run is attached."
+  },
+  "ffmpeg_control": {
+    "source": "out/control",
+    "status": "passed",
+    "differential_checks": 33554432,
+    "trace_mismatches": 0,
+    "contexts_rows": 30,
+    "k1": {
+      "P": {
+        "contexts": 2,
+        "fp": 0
+      },
+      "A": {
+        "contexts": 1,
+        "fp": 3
+      },
+      "B": {
+        "contexts": 2,
+        "fp": 3
+      },
+      "AB": {
+        "contexts": 1,
+        "fp": 3
+      },
+      "D": {
+        "contexts": 2,
+        "fp": 0
+      },
+      "DB": {
+        "contexts": 2,
+        "fp": 3
+      }
+    },
+    "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "contexts_sha256": "0b09bbe23686fa703640be72c5122f8a31ce99b96aa68988ec73196b5a64f7d7",
+    "interpretation": "FFmpeg 对照用于检查等深包装的上下文效应，不能替代 E2。"
+  }
+}

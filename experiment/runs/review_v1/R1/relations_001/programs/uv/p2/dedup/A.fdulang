@@ -1,0 +1,28 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < -4095) { halt; } else {
+        if (x <= 0) {
+            probe(x);
+        } else {
+            if (x < 1) { halt; } else {
+                if (x <= 4095) {
+                    probe(x);
+                } else {
+                    halt;
+                }
+            }
+        }
+    }
+    if (x == 1) { abort; }
+    return 0;
+}
+
+fn probe(x) {
+    let r = x;
+    if (x > 0) {
+        r = 0 - x;
+    }
+    if (r + x > 0) { abort; }
+    return 0;
+}

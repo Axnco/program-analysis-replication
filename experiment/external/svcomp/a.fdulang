@@ -1,0 +1,23 @@
+// Derived from SV-Benchmarks c/loop-invariants/linear-inequality-inv-a.c
+// Changes: nondeterministic uchar mapped to guarded integer inputs.
+// SPDX-License-Identifier: Apache-2.0
+fn main() {
+    let n = 0;
+    input(n);
+    if (n < 0) { halt; }
+    if (n > 255) { halt; }
+    if (n == 0) { halt; }
+    let v = 0;
+    let s = 0;
+    let i = 0;
+    while (i < n) {
+        input(v);
+        if (v < 0) { halt; }
+        if (v > 255) { halt; }
+        s = s + v;
+        i = i + 1;
+    }
+    if (s < v) { abort; }
+    if (s > 65025) { abort; }
+    halt;
+}

@@ -1,0 +1,55 @@
+// Adapted from FFmpeg/FFmpeg b08d7969c550a804a59511c7b83f2dd8cc0499b8 libavcodec/mathops.h L97-111 (mid_pred).
+// SPDX-License-Identifier: LGPL-2.1-or-later
+// Experimental harness and FDULang translation. See external/README.md.
+fn main() {
+    let a = 0; let b = 0; let c = 0;
+    input(a); input(b); input(c);
+    if (a < 0) { halt; }
+    if (a > 255) { halt; }
+    if (b < 0) { halt; }
+    if (b > 255) { halt; }
+    if (c < 0) { halt; }
+    if (c > 255) { halt; }
+    if (a <= b) {
+        left(a, b, c);
+    } else {
+        right(a, b, c);
+    }
+    return 0;
+}
+
+fn left(a, b, c) { return probe(a, b, c); }
+fn right(a, b, c) { return probe(a, b, c); }
+
+fn predict(a, b, c) {
+    let r = b;
+    if (a > r) {
+        if (c > r) {
+            if (c > a) { r = a; } else { r = c; }
+        }
+    } else {
+        if (r > c) {
+            if (c > a) { r = c; } else { r = a; }
+        }
+    }
+    return r;
+}
+
+fn probe(a, b, c) {
+    let r = predict(a, b, c);
+    if (r < 0) { abort; }
+    if (r > 255) { abort; }
+    if (a <= c) {
+        if (c <= b) {
+            if (r < a) { abort; }
+            if (r > b) { abort; }
+        }
+    }
+    if (a == b) {
+        if (b == c) {
+            if (r != a) { abort; }
+        }
+    }
+    if (r == 0) { abort; }
+    return 0;
+}

@@ -1,0 +1,23 @@
+fn main() {
+    let s = 0;
+    input(s);
+    if (s < -4) { halt; }
+    if (s > 4) { halt; }
+    if (s < 0) { wrap1(s); } else { wrap1(s); }
+    halt;
+}
+
+fn wrap1(v) {
+    return probe(v);
+}
+
+fn probe(x) {
+    let z = x;
+    let h = z + z;
+    let u = h - z;
+    let y = u + 5;
+    let t = y + 2;
+    if (t - z != 7) { abort; }
+    if (y == 7) { abort; }
+    return 0;
+}

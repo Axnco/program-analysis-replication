@@ -1,0 +1,70 @@
+{
+  "sealed_utc": "2026-12-23T00:22:30.225212Z",
+  "registration_sha256": "f50befa8ae6715b8189153c4149c93a3b74595a26aa6887f99f0bf1dc22b81bb",
+  "pre_ab_sha256": "7f033440cb6f0a4953c789d15126cfdf0834c0a2759caed783f52dbfb6df44c0",
+  "eligible_sha256": "f6b6f381b9280d5586d95a0d9f82f60072a9740ef5de2544a79b856eec3fae26",
+  "eligible_locked": true,
+  "registration": {
+    "protocol.md": "815ae4f751f3306d37da9633f02cbd37a5bf750e2d78c08d2a551affa7e70aa7",
+    "cases.py": "a139782ca2389db841ef8e96f9b98cb45bab5fd58d550ef5198311858f1a14ba",
+    "sources.py": "fbb786e4b8cb23c735095aed471a1b0a9fac50544d94499d4c7107fa1da733ba",
+    "grid.cpp": "87f74dcbc399397025af51871d9ab8e5f0bfcc1c7d063a8adfaa435f75301e7b",
+    "upstream.sha256": "1ad700fb10c12e3cfb868efb7fc8a400a598283330867400224daf38da230af0"
+  },
+  "configs": [
+    {
+      "domain": "interval",
+      "k": 0
+    },
+    {
+      "domain": "interval",
+      "k": 1
+    },
+    {
+      "domain": "interval",
+      "k": 2
+    },
+    {
+      "domain": "interval",
+      "k": 3
+    },
+    {
+      "domain": "interval",
+      "k": 4
+    },
+    {
+      "domain": "octagon",
+      "k": 0
+    },
+    {
+      "domain": "octagon",
+      "k": 1
+    },
+    {
+      "domain": "octagon",
+      "k": 2
+    },
+    {
+      "domain": "octagon",
+      "k": 3
+    },
+    {
+      "domain": "octagon",
+      "k": 4
+    }
+  ],
+  "artifacts": {
+    "registration.json": "f50befa8ae6715b8189153c4149c93a3b74595a26aa6887f99f0bf1dc22b81bb",
+    "source_prepare.json": "57619aaefd83756419830d939ed1c3ae9676f403799e7a9d6792e5618a82adb8",
+    "manifest.json": "40cf599ecfc9a20996e9133027caa2ca2c2993ce9989c01d46f77d58a08115f5",
+    "concrete.jsonl": "2d85a4f006112e430ea558ffaa8f157d1a0d031d7f47c4b95fca4136dd15d844",
+    "raw_static.jsonl": "8748fc90514f817f27dd81efc13f6620b8922040b67e696f8dd2e02cf8904751",
+    "pre_screening.csv": "c2be49bbbaa1f8c21eb0e348e634c008e66c3adcbd1515cec62ba406d15bdaa0",
+    "pre_ab.csv": "7f033440cb6f0a4953c789d15126cfdf0834c0a2759caed783f52dbfb6df44c0",
+    "pre_ab_P.csv": "b6aa15507ebe9e49b5c7f6235d776a52f4b28a56b35206c444c687f5fea91432",
+    "pre_ab_A.csv": "dda12110d2f8b9c54a36197633bcbcff70326cc1574581dde4d59338f3adc460",
+    "pre_ab_B.csv": "578498299ebcaf039a5dafe34658187e4f96174c5fd5fab319e2583aab5b2a77",
+    "pre_dedup.csv": "02707bb06238dab4f690a082a665ca8a77e7abfd993a3f2a18775a5a7a524cc2",
+    "dedup_seal.json": "adea62b97d1f6405ba356c50b563df8e96d08ad937105db0d02049240af51220"
+  }
+}

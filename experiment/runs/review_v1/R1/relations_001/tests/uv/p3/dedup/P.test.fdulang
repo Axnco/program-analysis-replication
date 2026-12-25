@@ -1,0 +1,47 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < -4095) { halt; } else {
+        if (x <= 0) {
+            probe_0(x);
+        } else {
+            if (x < 1) { halt; } else {
+                if (x <= 4095) {
+                    probe_1(x);
+                } else {
+                    halt;
+                }
+            }
+        }
+    }
+    if (x == 1) { abort; }
+    return 0;
+}
+
+fn probe_0(x) {
+    let r = x;
+    if (x > 0) {
+        r = 0 - x;
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (x > 0) {
+        if (r + x != 0) { abort; }
+    }
+    return 0;
+}
+
+fn probe_1(x) {
+    let r = x;
+    if (x > 0) {
+        r = 0 - x;
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (x > 0) {
+        if (r + x != 0) { abort; }
+    }
+    return 0;
+}

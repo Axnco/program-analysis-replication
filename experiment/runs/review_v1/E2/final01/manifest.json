@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "experiment": "E2",
+  "target_definition": "archived octagon k=1, status=ok, pattern=0001, b=4",
+  "target_keys_count": 48,
+  "target_a_counts": {
+    "1": 24,
+    "2": 24
+  },
+  "group_counts": {
+    "targets_0001_b4": 48,
+    "b4_0011": 72,
+    "b4_0000": 24,
+    "a0b4": 48,
+    "other_768": 768
+  },
+  "rounds": 2,
+  "jobs": 4,
+  "configuration": {
+    "domain": "octagon",
+    "mode": "inter",
+    "k": 1,
+    "widen_delay": 2,
+    "max_contexts": 10000,
+    "max_iterations": 1000000
+  },
+  "paths": {
+    "experiment": "extensions/review_v1/E2",
+    "dataset": "out/dataset",
+    "baseline": "out/build/fdulang",
+    "intervention": "extensions/review_v1/E2/build/e2",
+    "output": "runs/review_v1/E2/final01"
+  },
+  "hashes": {
+    "baseline": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "intervention": "f809d0d27b3fb141b43165090409880ff17e81fb600737420992867b79a85d3b",
+    "dataset_manifest": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+    "analysis": "d0c7d855a9e7d8bb114ad0d8421629eeba1f6ac6c1246cc837c12e4c2b712ed2",
+    "quartets": "b5458d4772742e227bac221249535d853a87c694dc8f6ab9cb2586b9ae8025ee"
+  },
+  "recovery_rule": "target key, stable two rounds, both analyzers success, baseline Q- alarm, E2 Q- absent, Q+ retained, rule applied",
+  "raw_log": "raw_cli.jsonl stores both CLI stdout/stderr and parsed JSON per version per round",
+  "completed_counts": {
+    "raw_cli_rows": 1920,
+    "record_rows": 1920,
+    "effect_rows": 960,
+    "stable_versions": 960,
+    "recovered_targets": 48
+  },
+  "course_regression": {
+    "status": "passed",
+    "cases": 46,
+    "analyses": 276,
+    "witnesses": 23,
+    "reference_mismatches": 0,
+    "failed": 0,
+    "fn": 0,
+    "output": "course_regression"
+  }
+}

@@ -1,0 +1,62 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < 0) { halt; } else {
+        if (x <= 96) {
+            probe_0(x);
+        } else {
+            if (x < 97) { halt; } else {
+                if (x <= 122) {
+                    probe_1(x);
+                } else {
+                    if (x < 123) { halt; } else {
+                        if (x <= 127) {
+                            probe_2(x);
+                        } else {
+                            halt;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (x == 97) { abort; }
+    return 0;
+}
+
+fn kernel(x) {
+    let r = x;
+    if (x > 96) {
+        if (x <= 122) {
+            r = x - 32;
+        }
+    }
+    return r;
+}
+
+fn probe_0(x) {
+    let r = kernel(x);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 32) { abort; }
+    return 0;
+}
+
+fn probe_1(x) {
+    let r = kernel(x);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 32) { abort; }
+    return 0;
+}
+
+fn probe_2(x) {
+    let r = kernel(x);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 32) { abort; }
+    return 0;
+}

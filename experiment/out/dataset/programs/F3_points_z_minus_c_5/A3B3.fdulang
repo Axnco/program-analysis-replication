@@ -1,0 +1,33 @@
+fn main() {
+    let s = 0;
+    input(s);
+    if (s < -4) { halt; }
+    if (s > 4) { halt; }
+    if (s < 0) { wrap1(-3); } else { wrap2(2); }
+    halt;
+}
+
+fn wrap1(v) {
+    return probe(v);
+}
+
+fn wrap2(v) {
+    return probe(v);
+}
+
+fn probe(x) {
+    let z = choose(x);
+    let y = calc(z);
+    if (z - y != 5) { abort; }
+    if (y == -4) { abort; }
+    return 0;
+}
+
+fn choose(x) {
+    if (x < 0) { return x + 1; }
+    return x - 1;
+}
+
+fn calc(v) {
+    return v - 5;
+}

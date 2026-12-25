@@ -1,0 +1,36 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < 0) { halt; } else {
+        if (x <= 96) {
+            probe(x);
+        } else {
+            if (x < 97) { halt; } else {
+                if (x <= 122) {
+                    probe(x);
+                } else {
+                    if (x < 123) { halt; } else {
+                        if (x <= 127) {
+                            probe(x);
+                        } else {
+                            halt;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (x == 97) { abort; }
+    return 0;
+}
+
+fn probe(x) {
+    let r = x;
+    if (x > 96) {
+        if (x <= 122) {
+            r = x - 32;
+        }
+    }
+    if (r > x) { abort; }
+    return 0;
+}

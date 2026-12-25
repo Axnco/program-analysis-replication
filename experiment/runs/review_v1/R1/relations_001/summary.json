@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "finished_utc": "2026-12-23T00:23:22.280221Z",
+  "configs": 10,
+  "rounds": 2,
+  "programs": 96,
+  "summary": [
+    {
+      "panel": "dedup",
+      "functions": 4,
+      "properties": 12,
+      "P_through": 12,
+      "PAB_single_through": 3,
+      "eligible": 3,
+      "hits": 3,
+      "rate": 1.0
+    },
+    {
+      "panel": "wrapper",
+      "functions": 4,
+      "properties": 12,
+      "P_through": 12,
+      "PAB_single_through": 0,
+      "eligible": 0,
+      "hits": 0,
+      "rate": null
+    }
+  ]
+}

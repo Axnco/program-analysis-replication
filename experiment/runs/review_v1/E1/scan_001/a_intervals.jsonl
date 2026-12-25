@@ -1,0 +1,18 @@
+{"seed": "F8_points_c_minus_z_2", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_c_minus_z_2", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_c_minus_z_2", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}
+{"seed": "F8_points_c_minus_z_5", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_c_minus_z_5", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_c_minus_z_5", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}
+{"seed": "F8_points_z_minus_c_2", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_minus_c_2", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_minus_c_2", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}
+{"seed": "F8_points_z_minus_c_5", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_minus_c_5", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_minus_c_5", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}
+{"seed": "F8_points_z_plus_c_2", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_plus_c_2", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_plus_c_2", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}
+{"seed": "F8_points_z_plus_c_5", "a": 1, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_plus_c_5", "a": 2, "b": 0, "k": 1, "events": [{"calls": [3], "z": [-2, 1]}]}
+{"seed": "F8_points_z_plus_c_5", "a": 3, "b": 0, "k": 1, "events": [{"calls": [4], "z": [1, 1]}, {"calls": [3], "z": [-2, -2]}]}

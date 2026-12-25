@@ -1,0 +1,1180 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-23T14:55:38.292009Z",
+  "runs": 18,
+  "contexts": 42,
+  "targets": [
+    "curl:p3",
+    "stb:p1",
+    "stb:p2"
+  ],
+  "requests": {
+    "dedup": [
+      [
+        "B",
+        1
+      ],
+      [
+        "AB",
+        1
+      ],
+      [
+        "AB",
+        2
+      ]
+    ],
+    "wrapper": [
+      [
+        "B",
+        2
+      ],
+      [
+        "AB",
+        2
+      ],
+      [
+        "AB",
+        3
+      ]
+    ]
+  },
+  "domain": "octagon",
+  "configuration": {
+    "domain": "octagon",
+    "mode": "inter",
+    "widen_delay": 2,
+    "max_contexts": 10000,
+    "max_iterations": 1000000
+  },
+  "original_solver_trace": "<original-experiment-root>/out/build/solver_trace.cpp",
+  "generated_solver_trace": "<original-experiment-root>/runs/review_v1/R1/kernel_002/solver_trace.kernel.cpp",
+  "generated_binary": "<original-experiment-root>/tmp/kernel-trace._r9hc34g/build/kernel",
+  "temporary_build_root": "<original-experiment-root>/tmp/kernel-trace._r9hc34g",
+  "summaries": [
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "dedup",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/curl/p3/dedup/B.fdulang",
+      "source_sha256": "d86b20851e419f587f442594df4ae40f9d1afaeddcfe75631ff1eb556aa054b0",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              96
+            ]
+          },
+          "returns": [
+            0,
+            96
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            5
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              97,
+              122
+            ]
+          },
+          "returns": [
+            65,
+            90
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            6
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              123,
+              127
+            ]
+          },
+          "returns": [
+            123,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/curl/p3/dedup/AB.fdulang",
+      "source_sha256": "66935dd6f88fdafd2dd432fad8fc490efeff1cfb3f7b6b2951c1e1927430dacb",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              127
+            ]
+          },
+          "returns": [
+            0,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/curl/p3/dedup/AB.fdulang",
+      "source_sha256": "66935dd6f88fdafd2dd432fad8fc490efeff1cfb3f7b6b2951c1e1927430dacb",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              96
+            ]
+          },
+          "returns": [
+            0,
+            96
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              97,
+              122
+            ]
+          },
+          "returns": [
+            65,
+            90
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              123,
+              127
+            ]
+          },
+          "returns": [
+            123,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "wrapper",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/curl/p3/wrapper/B.fdulang",
+      "source_sha256": "66935dd6f88fdafd2dd432fad8fc490efeff1cfb3f7b6b2951c1e1927430dacb",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              96
+            ]
+          },
+          "returns": [
+            0,
+            96
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              97,
+              122
+            ]
+          },
+          "returns": [
+            65,
+            90
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              123,
+              127
+            ]
+          },
+          "returns": [
+            123,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/curl/p3/wrapper/AB.fdulang",
+      "source_sha256": "a5e2e1835b043642658000fbcd78dd98c8ff88e27d2453e65557612a6f2a111e",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4,
+            5
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              127
+            ]
+          },
+          "returns": [
+            0,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "curl",
+      "property": "p3",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 3,
+      "source": "programs/curl/p3/wrapper/AB.fdulang",
+      "source_sha256": "a5e2e1835b043642658000fbcd78dd98c8ff88e27d2453e65557612a6f2a111e",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4,
+            5
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              96
+            ]
+          },
+          "returns": [
+            0,
+            96
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4,
+            5
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              97,
+              122
+            ]
+          },
+          "returns": [
+            65,
+            90
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4,
+            5
+          ],
+          "node": 16,
+          "event": "entry",
+          "vars": {
+            "x": [
+              123,
+              127
+            ]
+          },
+          "returns": [
+            123,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "dedup",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/stb/p1/dedup/B.fdulang",
+      "source_sha256": "f97cc0cd1cf18c594fd14eb7be3356f0bfb2a7e8a4faa8f7c0286590d711f165",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            6
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/stb/p1/dedup/AB.fdulang",
+      "source_sha256": "d05fa1322b3749c0d57ea00315bb12bc9a90933026275bb93ccc29f828dc9080",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              510
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p1/dedup/AB.fdulang",
+      "source_sha256": "d05fa1322b3749c0d57ea00315bb12bc9a90933026275bb93ccc29f828dc9080",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "wrapper",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p1/wrapper/B.fdulang",
+      "source_sha256": "d05fa1322b3749c0d57ea00315bb12bc9a90933026275bb93ccc29f828dc9080",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p1/wrapper/AB.fdulang",
+      "source_sha256": "032a7b9bec0c89e4ecbc70c92847b47a5190000259ea8faed899ae5b20be1916",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              510
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p1",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 3,
+      "source": "programs/stb/p1/wrapper/AB.fdulang",
+      "source_sha256": "032a7b9bec0c89e4ecbc70c92847b47a5190000259ea8faed899ae5b20be1916",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "dedup",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/stb/p2/dedup/B.fdulang",
+      "source_sha256": "61f85d685061095d3c006bf22f6f4383f8d52b0fc8e64b1e493845a92094d496",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            6
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 1,
+      "source": "programs/stb/p2/dedup/AB.fdulang",
+      "source_sha256": "efd217c56b98ddd0a8c6093efdb6cefb6fe1440d4f2dfc505bc9964cf57032ad",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              510
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "dedup",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p2/dedup/AB.fdulang",
+      "source_sha256": "efd217c56b98ddd0a8c6093efdb6cefb6fe1440d4f2dfc505bc9964cf57032ad",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "wrapper",
+      "variant": "B",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p2/wrapper/B.fdulang",
+      "source_sha256": "efd217c56b98ddd0a8c6093efdb6cefb6fe1440d4f2dfc505bc9964cf57032ad",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 2,
+      "source": "programs/stb/p2/wrapper/AB.fdulang",
+      "source_sha256": "e8a2a11a8cfc7a983795131f662bff8b462a443c355be70acdc93f45f059c3a4",
+      "kernel_contexts": 1,
+      "alerts": [
+        "A1",
+        "A2"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              510
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "case": "stb",
+      "property": "p2",
+      "panel": "wrapper",
+      "variant": "AB",
+      "domain": "octagon",
+      "k": 3,
+      "source": "programs/stb/p2/wrapper/AB.fdulang",
+      "source_sha256": "e8a2a11a8cfc7a983795131f662bff8b462a443c355be70acdc93f45f059c3a4",
+      "kernel_contexts": 3,
+      "alerts": [
+        "A1"
+      ],
+      "q_pos": true,
+      "abort_sites_match": true,
+      "entry_events": [
+        {
+          "function": "kernel",
+          "calls": [
+            1,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              -255,
+              -1
+            ]
+          },
+          "returns": [
+            0,
+            0
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            2,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              0,
+              255
+            ]
+          },
+          "returns": [
+            0,
+            255
+          ]
+        },
+        {
+          "function": "kernel",
+          "calls": [
+            3,
+            4,
+            5
+          ],
+          "node": 18,
+          "event": "entry",
+          "vars": {
+            "x": [
+              256,
+              510
+            ]
+          },
+          "returns": [
+            255,
+            255
+          ]
+        }
+      ]
+    }
+  ]
+}

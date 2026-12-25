@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "binary_sha256": "f809d0d27b3fb141b43165090409880ff17e81fb600737420992867b79a85d3b",
+  "design_sha256": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+  "manifest_sha256": "087e04a4bbf53290e2cb108904002a0607ec497a3027bf58dbfbe8ad54a204da",
+  "cases": 46,
+  "witnesses": 23,
+  "runs": 276,
+  "mismatches": 0,
+  "failed": 0,
+  "fn": 0,
+  "configs": [
+    {
+      "domain": "interval",
+      "k": 0,
+      "TP": 23,
+      "FP": 10,
+      "TN": 33,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "ea4339cf5b63718b6944beb708a749110726d857796a5f6377b8230e011a28b5"
+    },
+    {
+      "domain": "interval",
+      "k": 1,
+      "TP": 23,
+      "FP": 9,
+      "TN": 34,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "1e20042181bab6195cd2e8c7141908317a38cd6c1f8774a4f2c4a0ddb2b4cfe9"
+    },
+    {
+      "domain": "interval",
+      "k": 2,
+      "TP": 23,
+      "FP": 8,
+      "TN": 35,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "9d03eaef5f483cb6d9d2954c4888ce5a148c3a613a97ba06b4fe2b7e859c47b2"
+    },
+    {
+      "domain": "octagon",
+      "k": 0,
+      "TP": 23,
+      "FP": 6,
+      "TN": 37,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "7d6d44e6604e23986668436eb6979d87dc0b66b08ae039ae85ce952288bbc4be"
+    },
+    {
+      "domain": "octagon",
+      "k": 1,
+      "TP": 23,
+      "FP": 5,
+      "TN": 38,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "e7609300017485206fa3fb93cdbea327f188a8ce686e9112089b01214513360f"
+    },
+    {
+      "domain": "octagon",
+      "k": 2,
+      "TP": 23,
+      "FP": 4,
+      "TN": 39,
+      "FN": 0,
+      "mismatches": 0,
+      "failed": 0,
+      "reference_sha256": "a990b8e41a70feef3af3f3559d778e09860068cba7a18f583b6681d6fab9b6a3"
+    }
+  ]
+}

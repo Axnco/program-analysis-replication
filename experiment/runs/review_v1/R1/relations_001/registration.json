@@ -1,0 +1,207 @@
+{
+  "created_utc": "2026-12-23T00:22:25.196730Z",
+  "runner_sha256": "0e00bad673c41e6032ddcead611e42c4f05ab17ee7ef0ad463ca431d00b5f0d3",
+  "implementation_sha256": {
+    "protocol.md": "815ae4f751f3306d37da9633f02cbd37a5bf750e2d78c08d2a551affa7e70aa7",
+    "cases.py": "a139782ca2389db841ef8e96f9b98cb45bab5fd58d550ef5198311858f1a14ba",
+    "sources.py": "fbb786e4b8cb23c735095aed471a1b0a9fac50544d94499d4c7107fa1da733ba",
+    "grid.cpp": "87f74dcbc399397025af51871d9ab8e5f0bfcc1c7d063a8adfaa435f75301e7b",
+    "upstream.sha256": "1ad700fb10c12e3cfb868efb7fc8a400a598283330867400224daf38da230af0"
+  },
+  "binary": "fdulang",
+  "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+  "python": "3.13.18",
+  "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "panels": [
+    "wrapper",
+    "dedup"
+  ],
+  "variants": [
+    "P",
+    "A",
+    "B",
+    "AB"
+  ],
+  "configs": [
+    {
+      "domain": "interval",
+      "k": 0
+    },
+    {
+      "domain": "interval",
+      "k": 1
+    },
+    {
+      "domain": "interval",
+      "k": 2
+    },
+    {
+      "domain": "interval",
+      "k": 3
+    },
+    {
+      "domain": "interval",
+      "k": 4
+    },
+    {
+      "domain": "octagon",
+      "k": 0
+    },
+    {
+      "domain": "octagon",
+      "k": 1
+    },
+    {
+      "domain": "octagon",
+      "k": 2
+    },
+    {
+      "domain": "octagon",
+      "k": 3
+    },
+    {
+      "domain": "octagon",
+      "k": 4
+    }
+  ],
+  "repeats": 2,
+  "cases": [
+    {
+      "name": "curl",
+      "ranges": [
+        [
+          0,
+          96
+        ],
+        [
+          97,
+          122
+        ],
+        [
+          123,
+          127
+        ]
+      ],
+      "witness": 97,
+      "properties": [
+        {
+          "id": "p1",
+          "formula": "r<=x",
+          "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/lib/strcase.c"
+        },
+        {
+          "id": "p2",
+          "formula": "r>=x-32",
+          "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/lib/strcase.c"
+        },
+        {
+          "id": "p3",
+          "formula": "97<=x<=122 => r<x",
+          "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/lib/strcase.c"
+        }
+      ]
+    },
+    {
+      "name": "lua",
+      "ranges": [
+        [
+          48,
+          57
+        ],
+        [
+          65,
+          70
+        ],
+        [
+          97,
+          102
+        ]
+      ],
+      "witness": 65,
+      "properties": [
+        {
+          "id": "p1",
+          "formula": "r<=x-48",
+          "source": "https://github.com/lua/lua/blob/1ab3208a1fceb12fca8f24ba57d6e13c5bff15e3/lobject.c"
+        },
+        {
+          "id": "p2",
+          "formula": "r>=x-87",
+          "source": "https://github.com/lua/lua/blob/1ab3208a1fceb12fca8f24ba57d6e13c5bff15e3/lobject.c"
+        },
+        {
+          "id": "p3",
+          "formula": "48<=x<=57 => r==x-48",
+          "source": "https://github.com/lua/lua/blob/1ab3208a1fceb12fca8f24ba57d6e13c5bff15e3/lobject.c"
+        }
+      ]
+    },
+    {
+      "name": "uv",
+      "ranges": [
+        [
+          -4095,
+          0
+        ],
+        [
+          1,
+          4095
+        ]
+      ],
+      "witness": 1,
+      "properties": [
+        {
+          "id": "p1",
+          "formula": "r<=x",
+          "source": "https://github.com/libuv/libuv/blob/8fb9cb919489a48880680a56efecff6a7dfb4504/src/unix/core.c"
+        },
+        {
+          "id": "p2",
+          "formula": "r+x<=0",
+          "source": "https://github.com/libuv/libuv/blob/8fb9cb919489a48880680a56efecff6a7dfb4504/src/unix/core.c"
+        },
+        {
+          "id": "p3",
+          "formula": "x>0 => r+x==0",
+          "source": "https://github.com/libuv/libuv/blob/8fb9cb919489a48880680a56efecff6a7dfb4504/src/unix/core.c"
+        }
+      ]
+    },
+    {
+      "name": "stb",
+      "ranges": [
+        [
+          -255,
+          -1
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          256,
+          510
+        ]
+      ],
+      "witness": 255,
+      "properties": [
+        {
+          "id": "p1",
+          "formula": "r-x<=255",
+          "source": "https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L2484-L2492"
+        },
+        {
+          "id": "p2",
+          "formula": "x-r<=255",
+          "source": "https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L2484-L2492"
+        },
+        {
+          "id": "p3",
+          "formula": "0<=x<=255 => r==x",
+          "source": "https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L2484-L2492"
+        }
+      ]
+    }
+  ],
+  "source_prepare": "sources.prepare(out)"
+}

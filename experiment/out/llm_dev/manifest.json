@@ -1,0 +1,389 @@
+{
+  "stage": "dev_smoke",
+  "base": 2251,
+  "prompt_sha256": "16444dbee30511391e73bb611557d6bf66fc1a76bd3f8f73685fbe92b6619434",
+  "singles_sha256": "2ec69476fda5c2bab342e00a584c18c8424b5ff60a410a7118856610f7183df7",
+  "validation_sha256": "eacf6fb72fdb7c33142a1b8f48a555dd516ce6ac01446066b12e8c6e0a2ea3a7",
+  "generator_sha256": "faf9ff5c42b79cddd0c869c7a0b58938b1433f3e09f8ef9556bf054d7f28ae93",
+  "tokenizer_check_required": true,
+  "input_token_cap": 3500,
+  "output_token_cap": 256,
+  "pairs": [
+    {
+      "seed": "F1_points_z_plus_c_2",
+      "group": "ce72b0a6bbb2",
+      "id_to_a_b": {
+        "V21": [
+          2,
+          4
+        ],
+        "V41": [
+          1,
+          1
+        ],
+        "V02": [
+          2,
+          2
+        ],
+        "V03": [
+          1,
+          4
+        ],
+        "V64": [
+          3,
+          2
+        ],
+        "V72": [
+          3,
+          4
+        ],
+        "V77": [
+          3,
+          1
+        ],
+        "V59": [
+          2,
+          1
+        ],
+        "V58": [
+          1,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/ce72b0a6bbb2_code.json",
+          "sha256": "f9221a0266704f3c397b30092ea82903acaac81569e52e702847e4750c865587",
+          "bytes_with_prompt": 3495,
+          "chars_with_prompt": 2501
+        },
+        "state": {
+          "file": "requests/ce72b0a6bbb2_state.json",
+          "sha256": "33a88d7f149ef0a99fa2629e9aa15cf635f7407e2f50e67e626c58b21bada09c",
+          "bytes_with_prompt": 4917,
+          "chars_with_prompt": 3923
+        }
+      }
+    },
+    {
+      "seed": "F1_ranges_z_plus_c_2",
+      "group": "a43e44bb6e62",
+      "id_to_a_b": {
+        "V22": [
+          3,
+          2
+        ],
+        "V53": [
+          2,
+          2
+        ],
+        "V32": [
+          1,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/a43e44bb6e62_code.json",
+          "sha256": "5efdf78738efddc48c160f4c81a70bf7619164f157c03447ed4d827c4b02d53f",
+          "bytes_with_prompt": 3006,
+          "chars_with_prompt": 2012
+        },
+        "state": {
+          "file": "requests/a43e44bb6e62_state.json",
+          "sha256": "b0de92e51cf18a1d290ee8f489636f4cb8b08dc8c8ba4c298c80fbba02153482",
+          "bytes_with_prompt": 3972,
+          "chars_with_prompt": 2978
+        }
+      }
+    },
+    {
+      "seed": "F2_points_z_plus_c_2",
+      "group": "03e3d948c59f",
+      "id_to_a_b": {
+        "V95": [
+          1,
+          2
+        ],
+        "V94": [
+          1,
+          1
+        ],
+        "V33": [
+          2,
+          2
+        ],
+        "V18": [
+          3,
+          4
+        ],
+        "V70": [
+          3,
+          1
+        ],
+        "V89": [
+          1,
+          4
+        ],
+        "V77": [
+          3,
+          2
+        ],
+        "V22": [
+          2,
+          4
+        ],
+        "V05": [
+          2,
+          1
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/03e3d948c59f_code.json",
+          "sha256": "c79fde638bb47522d615cedb4edac39f75b189f953ce83a3cea2661444beb4a1",
+          "bytes_with_prompt": 3539,
+          "chars_with_prompt": 2545
+        },
+        "state": {
+          "file": "requests/03e3d948c59f_state.json",
+          "sha256": "b537da65bb316eb7929edf2b263e1e0efd3eb78049a9366d9492ecb72293386f",
+          "bytes_with_prompt": 4925,
+          "chars_with_prompt": 3931
+        }
+      }
+    },
+    {
+      "seed": "F2_ranges_z_plus_c_2",
+      "group": "5507c0cedb66",
+      "id_to_a_b": {
+        "V11": [
+          2,
+          2
+        ],
+        "V17": [
+          3,
+          2
+        ],
+        "V62": [
+          1,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/5507c0cedb66_code.json",
+          "sha256": "40ec37f98de101d7bbe56222ad8c53a9cc8756f7cc50f82671ffd6fcc9949ae9",
+          "bytes_with_prompt": 3050,
+          "chars_with_prompt": 2056
+        },
+        "state": {
+          "file": "requests/5507c0cedb66_state.json",
+          "sha256": "161f98fc7e6e05c672130659906789ee45cde23236269fc604fa4a9b12ef0b8e",
+          "bytes_with_prompt": 3995,
+          "chars_with_prompt": 3001
+        }
+      }
+    },
+    {
+      "seed": "F3_points_z_plus_c_2",
+      "group": "c064af69b7c5",
+      "id_to_a_b": {
+        "V96": [
+          2,
+          2
+        ],
+        "V34": [
+          3,
+          2
+        ],
+        "V02": [
+          1,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/c064af69b7c5_code.json",
+          "sha256": "50fddde599c4de2ee33c0f51aa4e286f637ae6c5bc26a70e106d4223568197ea",
+          "bytes_with_prompt": 3095,
+          "chars_with_prompt": 2101
+        },
+        "state": {
+          "file": "requests/c064af69b7c5_state.json",
+          "sha256": "42b890f08d18347de4d746b502ebb76a4200e18550f28963f42e7f6fb534a191",
+          "bytes_with_prompt": 4131,
+          "chars_with_prompt": 3137
+        }
+      }
+    },
+    {
+      "seed": "F3_ranges_z_plus_c_2",
+      "group": "d219e8fd9e0a",
+      "id_to_a_b": {
+        "V32": [
+          1,
+          2
+        ],
+        "V70": [
+          3,
+          2
+        ],
+        "V03": [
+          2,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/d219e8fd9e0a_code.json",
+          "sha256": "59c0a5c23d75cf4b625bf7da53f6665dd11e471b8f21243ef258e0f24a19e1b7",
+          "bytes_with_prompt": 3088,
+          "chars_with_prompt": 2094
+        },
+        "state": {
+          "file": "requests/d219e8fd9e0a_state.json",
+          "sha256": "ad99e7e173a13503b8188c0ba221846359192f8c250f93d23841f13630f24a49",
+          "bytes_with_prompt": 4132,
+          "chars_with_prompt": 3138
+        }
+      }
+    },
+    {
+      "seed": "F4_points_z_plus_c_2",
+      "group": "8ac0c1ddaab1",
+      "id_to_a_b": {
+        "V77": [
+          2,
+          2
+        ],
+        "V96": [
+          2,
+          1
+        ],
+        "V87": [
+          2,
+          4
+        ],
+        "V33": [
+          3,
+          3
+        ],
+        "V68": [
+          1,
+          1
+        ],
+        "V22": [
+          1,
+          3
+        ],
+        "V75": [
+          2,
+          3
+        ],
+        "V06": [
+          3,
+          4
+        ],
+        "V18": [
+          1,
+          2
+        ],
+        "V21": [
+          3,
+          1
+        ],
+        "V00": [
+          3,
+          2
+        ],
+        "V94": [
+          1,
+          4
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/8ac0c1ddaab1_code.json",
+          "sha256": "112fdeb8c46a58f2a25c49f2be5a4181989f8cb49a4d80fd0f902e509ccbf4ab",
+          "bytes_with_prompt": 3792,
+          "chars_with_prompt": 2798
+        },
+        "state": {
+          "file": "requests/8ac0c1ddaab1_state.json",
+          "sha256": "3bd00929493df5c1390613f2da9ee30dc62e7ca0b45daa0bb8ec72178fd1cee0",
+          "bytes_with_prompt": 5387,
+          "chars_with_prompt": 4393
+        }
+      }
+    },
+    {
+      "seed": "F4_ranges_z_plus_c_2",
+      "group": "e49edf72ce62",
+      "id_to_a_b": {
+        "V95": [
+          2,
+          3
+        ],
+        "V20": [
+          1,
+          1
+        ],
+        "V19": [
+          3,
+          3
+        ],
+        "V71": [
+          1,
+          3
+        ],
+        "V35": [
+          1,
+          4
+        ],
+        "V46": [
+          3,
+          2
+        ],
+        "V78": [
+          1,
+          2
+        ],
+        "V91": [
+          3,
+          4
+        ],
+        "V75": [
+          3,
+          1
+        ],
+        "V42": [
+          2,
+          4
+        ],
+        "V76": [
+          2,
+          1
+        ],
+        "V61": [
+          2,
+          2
+        ]
+      },
+      "requests": {
+        "code": {
+          "file": "requests/e49edf72ce62_code.json",
+          "sha256": "ae52b4ddc6a0e845221c10008904f16500d35c84f30f16ea833a07c7d0b30f86",
+          "bytes_with_prompt": 3785,
+          "chars_with_prompt": 2791
+        },
+        "state": {
+          "file": "requests/e49edf72ce62_state.json",
+          "sha256": "8e65f1e6231a5d0dcd211cebbc0dd41581c5b0616b62a6a3f0f8c2821c5e1c88",
+          "bytes_with_prompt": 5380,
+          "chars_with_prompt": 4386
+        }
+      }
+    }
+  ]
+}

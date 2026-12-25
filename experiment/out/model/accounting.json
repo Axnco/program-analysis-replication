@@ -1,0 +1,29 @@
+{
+  "pilot": {
+    "rows": 16,
+    "counts": {
+      "valid": 16
+    },
+    "usage_records": 16,
+    "input_tokens": 21336,
+    "visible": 484,
+    "reasoning": 11347,
+    "over_total_cap": 16,
+    "max_input": 1856,
+    "max_visible": 46
+  },
+  "dev_sha256": "45d8fea7d44dccbf8b859a2e060df42b978afebe66972964ba811f3817063b20",
+  "config_sha256": "e73d3d099663bb5ffd185cca9ab696612c37f2a136c3acacc14000f05d0e16ba",
+  "transport_sha256": "21a799edd739ef5c4da2d269b56247e753f7bce659ba76ff461cdd8a2ab30823",
+  "accounting_sha256": "352a8dcf6c11a8288d08ca39b7b3046feda501012cd7fe22d0b9347f80d03caa",
+  "runner_sha256": "4b689647984d6a6a1aaaaf8b4a03ba0c92478e2b5bca688bfa67165108e0e86e",
+  "freeze_sha256": "4971b40af631a6422173a63f4cd05147b5765ba802277e86a62f616a2e7b073c",
+  "evaluate_sha256": "2b5e1e760fddc6a0c5e7898293630626cc9280d5f41d57caec974d8dee55a644",
+  "rank_sha256": "ac371e059349c7041cdd4fadf18374154718213ef55c5c25be3b952871af2053",
+  "counting": "visible=completion_tokens minus explicit reasoning_tokens. Also score combined cap.",
+  "max_input": 3500,
+  "max_visible": 256,
+  "retries": 0,
+  "workers": 8,
+  "registered": "2026-12-22T00:28:59.571642+00:00"
+}

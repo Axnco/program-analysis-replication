@@ -1,0 +1,23 @@
+{
+  "group": "a0f2fa5bba4a",
+  "arm": "code",
+  "request_sha256": "1fb4940cae379cbd735815233cc3f3132c3836e8b0922a7c4aac4177311d2846",
+  "config_sha256": "e73d3d099663bb5ffd185cca9ab696612c37f2a136c3acacc14000f05d0e16ba",
+  "input_tokens": 1181,
+  "estimated_input": 1181,
+  "output_tokens": 0,
+  "usage_reported": false,
+  "attempts": 1,
+  "cost": null,
+  "wall_ms": 9265.357124852017,
+  "prepare_ms": 0.28733396902680397,
+  "text": "",
+  "error": "http_502",
+  "status": 502,
+  "started": "2026-12-22T00:45:34.870077+00:00",
+  "body_sha256": "49f570e0f418c8c63c3e33be0da6c6be86eb246d06afddef71eaf3b079a52248",
+  "hints": [
+    "stream"
+  ],
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-23T14:50:41.473722Z",
+  "batch": "relations_001",
+  "output": "<original-experiment-root>/runs/review_v1/R1/trace_002",
+  "script": "<original-experiment-root>/extensions/review_v1/R1/trace_ab.py",
+  "script_sha256": "d2933180bdba81b11aff053fbb382f0fed2df0949ccb0e217a92c17742679bfb",
+  "trace_binary": "<original-experiment-root>/out/build/trace",
+  "trace_binary_sha256": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3",
+  "python": "3.13.18",
+  "source_manifest": "<original-experiment-root>/runs/review_v1/R1/relations_001/manifest.json",
+  "raw_ab": "<original-experiment-root>/runs/review_v1/R1/relations_001/raw_ab.jsonl",
+  "programs": 24,
+  "analyses": 72,
+  "rounds_compared": 2,
+  "guards": 142,
+  "qpos_retained": true,
+  "nonbottom_guards": 77,
+  "focus": {
+    "curl/p3/dedup": [
+      {
+        "k": 1,
+        "probe_contexts": 3,
+        "guard_contexts": 1,
+        "x_low": 97,
+        "x_high": 122,
+        "r_low": 0,
+        "r_high": 127,
+        "true_bottom": 0,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 1,
+        "x_low": 97,
+        "x_high": 122,
+        "r_low": 65,
+        "r_high": 90,
+        "true_bottom": 1,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ],
+    "stb/p1/dedup": [
+      {
+        "k": 1,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 2,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 3,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ],
+    "stb/p2/dedup": [
+      {
+        "k": 1,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 2,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 3,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ],
+    "curl/p3/wrapper": [
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 1,
+        "x_low": 97,
+        "x_high": 122,
+        "r_low": 0,
+        "r_high": 127,
+        "true_bottom": 0,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 3,
+        "probe_contexts": 3,
+        "guard_contexts": 1,
+        "x_low": 97,
+        "x_high": 122,
+        "r_low": 65,
+        "r_high": 90,
+        "true_bottom": 1,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ],
+    "stb/p1/wrapper": [
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 2,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 3,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 3,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ],
+    "stb/p2/wrapper": [
+      {
+        "k": 2,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 2,
+        "nonbottom_guards": 1,
+        "guard_alert": 1,
+        "q_neg_alert": 1
+      },
+      {
+        "k": 3,
+        "probe_contexts": 3,
+        "guard_contexts": 3,
+        "x_low": -255,
+        "x_high": 510,
+        "r_low": 0,
+        "r_high": 255,
+        "true_bottom": 3,
+        "nonbottom_guards": 0,
+        "guard_alert": 0,
+        "q_neg_alert": 0
+      }
+    ]
+  },
+  "reproduce": "cd <original-experiment-root> && conda run -n fdulang-paper python -B extensions/review_v1/R1/trace_ab.py"
+}

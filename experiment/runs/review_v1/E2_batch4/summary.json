@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "versions": 960,
+  "baseline_runs": 1920,
+  "intervention_runs": 1920,
+  "target_b4": 48,
+  "target_before_fp": 48,
+  "target_recovered": 48,
+  "target_after_fp": 0,
+  "all_intervention_new_fn": 0,
+  "all_intervention_status": {
+    "stable": 960
+  },
+  "applied_by_ab": {
+    "(0, 0, '0')": 48,
+    "(0, 1, '0')": 48,
+    "(0, 2, '0')": 48,
+    "(0, 3, '0')": 48,
+    "(0, 4, '1')": 48,
+    "(1, 0, '0')": 48,
+    "(1, 1, '0')": 48,
+    "(1, 2, '0')": 48,
+    "(1, 3, '0')": 48,
+    "(1, 4, '1')": 48,
+    "(2, 0, '0')": 48,
+    "(2, 1, '0')": 48,
+    "(2, 2, '0')": 48,
+    "(2, 3, '0')": 48,
+    "(2, 4, '1')": 48,
+    "(3, 0, '0')": 48,
+    "(3, 1, '0')": 48,
+    "(3, 2, '0')": 48,
+    "(3, 3, '0')": 48,
+    "(3, 4, '1')": 48
+  },
+  "skip_reasons": {
+    "no_candidate": 768,
+    "applied": 192
+  },
+  "course_regression": {
+    "cases": 46,
+    "runs": 138,
+    "failed": 0,
+    "fn": 0,
+    "by_k": {
+      "0": {
+        "tp": 23,
+        "fp": 6,
+        "fn": 0
+      },
+      "1": {
+        "tp": 23,
+        "fp": 5,
+        "fn": 0
+      },
+      "2": {
+        "tp": 23,
+        "fp": 4,
+        "fn": 0
+      }
+    }
+  },
+  "stable_target_keys": 48,
+  "files": {
+    "aggregate.csv": "16d296af4375d1a751244360412b0aa60f444f4855eab4fac8e35bbeefb4ec26",
+    "course.csv": "be53fa4568bef6f85e60633c952f0303dac3fc4ae88ce2e7f0ebb9f5c5aea189",
+    "course_summary.json": "1e266d05ff036583e813782f5fccf14d7d7755a453ef940df45350cde5713394",
+    "development_smoke.csv": "3b17338a55997dbbcb52628c0908634fb47d144b2f2d83816d92aa5eba8a0e87",
+    "effects.csv": "d77b28a130d32a1fd507cf66b53488d832e31d53669efa2eb879371b0a314425",
+    "paired.csv": "f0ff0ac8f488abef7d924a45a32600ec1f739efdb1c93e898558ac91ca935846",
+    "raw.jsonl": "fdebf4182488c6ef6ea307730fa07a209059ea64193dea6c44a0dc4c87280609",
+    "records.csv": "9e98b2465ec3f44da77b63401f7b542ba38b7f4dd310fded2a89d0ef4ed4c9a1",
+    "summary.md": "e56abc14eab2d175e362285a8d22655a84794816907ad05308f63acadea5a373"
+  },
+  "new_fp": 0,
+  "after_fp_total": 336,
+  "b4_applied": 192,
+  "b4_non_target_before_fp": 96,
+  "b4_non_target_no_fp": 48
+}

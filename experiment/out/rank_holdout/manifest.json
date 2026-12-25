@@ -1,0 +1,48 @@
+{
+  "split": "holdout",
+  "stage": "non_model_orders_only",
+  "seeds": 48,
+  "primary_seeds": 48,
+  "eligible": 288,
+  "sizes": {
+    "9": 24,
+    "3": 24
+  },
+  "shuffle_seeds": [
+    2251,
+    2252,
+    2253
+  ],
+  "methods": [
+    "diversity",
+    "history",
+    "mechanism"
+  ],
+  "random_orders_per_seed": 1000,
+  "model_arms_permitted": true,
+  "history": "development only",
+  "wall": {
+    "limit_ms": 94.63251050000122,
+    "full20_ms": 162.11067675000052,
+    "measure": "sum of two-round per-file medians, concurrent workers, descriptive only"
+  },
+  "inputs": {
+    "config": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "seeds": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+    "rules": "ff472946e8feab638fbebcadd78c569811ebb179de60b10f01011a807756cd96",
+    "ranking": "8ec3696fcffa170fd3bdc565f6c4fb9aa4092c287d6858353b9961fbdf5dd227",
+    "singles": "5979be5a942e3c14cf78c8181303a1b6cb85459e435efc1c883495fabdbf43d8",
+    "dev_quartets": "b25db333b863a2f4f7ce4194bd5e7ebe24213f7494e6708647d0a2be5d8d4962",
+    "calibration": "bd82e82c99a870bd21ba119ccef88bb60c72d85bc7a082bde8d4b0e94ad5348e",
+    "protocol": "09519bc4879db177f678bbc1331675ebd0fc3cb21ff01a18ac5955ce9eb2ac00",
+    "versions": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+    "manifest": "2d7a3930cdb74c64a8540a1d631c07542deff6e8b50af6746dbd4dc6be8bbf83",
+    "prompt": "16444dbee30511391e73bb611557d6bf66fc1a76bd3f8f73685fbe92b6619434"
+  },
+  "files": {
+    "features.csv": "573e91f20491ae52c198b39a757d5877153596c42325ca6d079d96917cdf6676",
+    "pool.csv": "81f8e869651ddcfc4e668aacd09a45855aa70fe3f7cf1e1c998a205ab7e01557",
+    "random.jsonl": "35f9bb01ac20694959e3bd0e5252323cfa5b11232678a1997776661562285565",
+    "rankings.jsonl": "62bcff1d2c4ea4cd8bf98a27d8ef0edbfbb69456ec5827e07e66da8197603ee1"
+  }
+}

@@ -1,0 +1,6 @@
+group,versions,baseline_fp,intervention_fp,applied_versions,qplus_fn,stable
+targets_0001_b4,48,48,0,48,0,48
+b4_0011,72,72,0,72,0,72
+b4_0000,24,0,0,24,0,24
+a0b4,48,24,0,48,0,48
+other_768,768,336,336,0,0,768

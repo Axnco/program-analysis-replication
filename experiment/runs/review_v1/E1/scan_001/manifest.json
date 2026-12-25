@@ -1,0 +1,190 @@
+{
+  "status": "passed",
+  "scope": "E1 exploratory, previously unblinded",
+  "batch": "scan_001",
+  "counts": {
+    "programs": 576,
+    "concrete": 7488,
+    "outcomes": {
+      "normal": 4608,
+      "q_pos": 2880
+    },
+    "domain_checks": 5184,
+    "outside_checks": 2304,
+    "witnesses": 576,
+    "clean_runs": 1152,
+    "trace_runs": 576,
+    "quartets": 288,
+    "eligible": 288,
+    "patterns": {
+      "0001": 108,
+      "0000": 180
+    },
+    "same_bounds": 288,
+    "same_alert": 288,
+    "trace_match": 576,
+    "delta2_sources": 72,
+    "delta2_alarms": 72,
+    "delta2_patterns": 36
+  },
+  "failures": {
+    "failed": 0,
+    "unstable": 0,
+    "missed_positive": 0,
+    "trace_failed": 0,
+    "trace_mismatch_or_missing": 0,
+    "branch_mismatch_or_missing": 0,
+    "bounds_mismatch_or_missing": 0,
+    "alert_mismatch_or_missing": 0,
+    "ineligible": 0,
+    "delta2_source": 0,
+    "delta2_alarm": 0,
+    "delta2_pattern": 0
+  },
+  "commands": [
+    "python -B extensions/review_v1/E1/report.py scan_001 --verify",
+    "python -B extensions/review_v1/E1/predict.py NEW_BATCH",
+    "python -B extensions/review_v1/E1/scan.py NEW_BATCH --jobs 4",
+    "python -B extensions/review_v1/E1/report.py NEW_BATCH"
+  ],
+  "prediction": {
+    "sealed_utc": "2026-12-22T09:36:12.354638+00:00",
+    "inputs": {
+      "seed_plan.csv": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+      "singles.jsonl": "5979be5a942e3c14cf78c8181303a1b6cb85459e435efc1c883495fabdbf43d8",
+      "predict.py": "b7851ab666d824523e18a3a250795871da13cf2c0aff5f914ffabfd6ef5748e6"
+    },
+    "rows": 288,
+    "predictions_sha256": "a9c5340e5cf596fd79b6bda61a615c499fe3693aa28e0200a1852d9dd983e924",
+    "intervals_sha256": "f767dbf3a55cfd80a7ef3859b0854cfe564575244bb2445831940216edb903d0"
+  },
+  "started_utc": "2026-12-22T09:37:19.111894+00:00",
+  "seal_sha256": "0bfb811bf2df1387dda9ef25b5510e81348c4052c86456839b73487122f7018d",
+  "dependencies": {
+    "extensions/review_v1/E1/generator.py": "0d8a92d0c3b748d5e75a1b4fa9e0b52000f10038e0678b648ed6cb09e8607fcb",
+    "extensions/review_v1/E1/oracle.py": "a64ec4962ea6b733c5965d37b83ac219bfb84908b5cb5a512261f0c1b5537e39",
+    "extensions/review_v1/E1/predict.py": "b7851ab666d824523e18a3a250795871da13cf2c0aff5f914ffabfd6ef5748e6",
+    "extensions/review_v1/E1/scan.py": "8d6e292f7ebf18ff6195770baf2123726dc06923a3cae6e7afebf89b2e9fc483",
+    "analysis_runs.py": "0cc95a492e1d2526356096efe766fce104180dc29c2b38d4b27cbb45226279fa",
+    "dataset.py": "135a8fabca14f4845e76b01bd4234b4a7026af0b96fbd0b4a32f250773706305",
+    "build.py": "2d20b5e6515ed560358aaef66f7b1560138ec3465546222f5e6b6bcdba47602d",
+    "trace.hpp": "1a34ceb5f31764b1760a65b349d28d864960875a2f79591c8a2309ca9d3e5cff",
+    "out/build/solver_trace.cpp": "054d6b1d0da0bab32cbdabec5e03017f66e8a462928e3a1e17bd0cb666131ece",
+    "out/build/fdulang.json": "f3063ce6102e87f3f67cb79e3128ce5636997f09756f2dffc44f43df7d1c6d08",
+    "out/build/trace.json": "c77fc34a7bd38d11a1877d3474951fbda8ae1867a00277a23ab0a05e3566b8f8",
+    "out/holdout/summary.json": "9bd2a0c92a80da09c7604bac6da54e6d09f82c0f5b21fa868cd55d288196722a",
+    "design.json": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "fdulang": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "trace": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3"
+  },
+  "python": "3.13.18",
+  "platform": "macOS-15.7.9-arm64-arm-64bit-Mach-O",
+  "compilers": {
+    "fdulang": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+    "trace": "Apple clang version 17.0.0 (clang-1700.0.13.5)"
+  },
+  "flags": {
+    "fdulang": [
+      "-std=c++17",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic"
+    ],
+    "trace": [
+      "-std=c++17",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic"
+    ]
+  },
+  "jobs": 4,
+  "inputs": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    -2147483648,
+    -5,
+    5,
+    2147483647
+  ],
+  "params": {
+    "domain": "octagon",
+    "mode": "inter",
+    "k": 1,
+    "widen_delay": 2,
+    "max_contexts": 10000,
+    "max_iterations": 1000000
+  },
+  "shuffle_seeds": [
+    20261221,
+    20261222
+  ],
+  "trace_seed": 20261221,
+  "selection": {
+    "family": "F8",
+    "layout": "points",
+    "split": "holdout",
+    "unblinded": true,
+    "seeds": [
+      "F8_points_z_plus_c_2",
+      "F8_points_z_plus_c_5",
+      "F8_points_z_minus_c_2",
+      "F8_points_z_minus_c_5",
+      "F8_points_c_minus_z_2",
+      "F8_points_c_minus_z_5"
+    ],
+    "deltas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "a": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "b": [
+      0,
+      1,
+      4
+    ]
+  },
+  "finished_utc": "2026-12-22T09:37:30.617848+00:00",
+  "raw_sha256": {
+    "a_intervals.jsonl": "f767dbf3a55cfd80a7ef3859b0854cfe564575244bb2445831940216edb903d0",
+    "executions.jsonl": "187fd155f9682741c75a37d2830f06ed86f154bf3f6cd0b144c052983ac19f70",
+    "prediction_seal.json": "0bfb811bf2df1387dda9ef25b5510e81348c4052c86456839b73487122f7018d",
+    "predictions.csv": "a9c5340e5cf596fd79b6bda61a615c499fe3693aa28e0200a1852d9dd983e924",
+    "raw.jsonl": "ee7e4a8a89e8139a5e41d933eec58437345a8ec102e11e4d9d33196013a91472",
+    "start.json": "3d0b08036562d5014b71c38c9536e3a77adc66b6e613b75eb2baa685aef142f0",
+    "trace.jsonl": "bd01fb55034ad110e72cc1104703b23815a4293869833ea01b390865b8200992",
+    "versions.jsonl": "826f790eea8085468a55997d51bb3d8a8d71cb3812a85d7f0b4a783e4dfd8015"
+  },
+  "finish_sha256": "ce7d2166885723aaa88d93d81c5d2f4ba43e4b8386259b823ac28a224b70743d",
+  "report_sha256": "b9f43775f4078ef02b61aa7df757de3d95a40cecfcc8d2f81299a3c8f5b13bd5",
+  "baselines": {
+    "analysis.csv": "d0c7d855a9e7d8bb114ad0d8421629eeba1f6ac6c1246cc837c12e4c2b712ed2",
+    "quartets.csv": "b5458d4772742e227bac221249535d853a87c694dc8f6ab9cb2586b9ae8025ee"
+  },
+  "tables_sha256": {
+    "summary.md": "3e6049689a24c1b9af1a4ccc68d431d19d9fd8bb5d6b460d4811b82d8ee297fc",
+    "analysis.csv": "172895fc571ded3814f26b60de84ddd4e74755cafc1d82c537d3800223cff281",
+    "observed.csv": "545257103fcc8229356336903a0156241d89fd53309cfa7489cd4a41a293ed71",
+    "by_delta.csv": "84a467ccac218028ab4d22c64fc8dd5176f95c45f14189df8b7b43511c09b1c6",
+    "exceptions.csv": "f60588d994c20a013a6de41c0dc3a6f8797abf70bb0417e6fd69c966eced279b"
+  }
+}

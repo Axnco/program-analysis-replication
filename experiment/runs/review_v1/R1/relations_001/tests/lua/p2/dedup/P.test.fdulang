@@ -1,0 +1,127 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < 48) { halt; } else {
+        if (x <= 57) {
+            probe_0(x);
+        } else {
+            if (x < 65) { halt; } else {
+                if (x <= 70) {
+                    probe_1(x);
+                } else {
+                    if (x < 97) { halt; } else {
+                        if (x <= 102) {
+                            probe_2(x);
+                        } else {
+                            halt;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (x == 65) { abort; }
+    return 0;
+}
+
+fn probe_0(x) {
+    let r = 0;
+    if (x >= 48) {
+        if (x <= 57) {
+            r = x - 48;
+        } else {
+            if (x >= 65) {
+                if (x <= 70) {
+                    r = x - 55;
+                } else {
+                    if (x >= 97) {
+                        if (x <= 102) {
+                            r = x - 87;
+                        } else {
+                            halt;
+                        }
+                    } else {
+                        halt;
+                    }
+                }
+            } else {
+                halt;
+            }
+        }
+    } else {
+        halt;
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 87) { abort; }
+    return 0;
+}
+
+fn probe_1(x) {
+    let r = 0;
+    if (x >= 48) {
+        if (x <= 57) {
+            r = x - 48;
+        } else {
+            if (x >= 65) {
+                if (x <= 70) {
+                    r = x - 55;
+                } else {
+                    if (x >= 97) {
+                        if (x <= 102) {
+                            r = x - 87;
+                        } else {
+                            halt;
+                        }
+                    } else {
+                        halt;
+                    }
+                }
+            } else {
+                halt;
+            }
+        }
+    } else {
+        halt;
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 87) { abort; }
+    return 0;
+}
+
+fn probe_2(x) {
+    let r = 0;
+    if (x >= 48) {
+        if (x <= 57) {
+            r = x - 48;
+        } else {
+            if (x >= 65) {
+                if (x <= 70) {
+                    r = x - 55;
+                } else {
+                    if (x >= 97) {
+                        if (x <= 102) {
+                            r = x - 87;
+                        } else {
+                            halt;
+                        }
+                    } else {
+                        halt;
+                    }
+                }
+            } else {
+                halt;
+            }
+        }
+    } else {
+        halt;
+    }
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < x - 87) { abort; }
+    return 0;
+}

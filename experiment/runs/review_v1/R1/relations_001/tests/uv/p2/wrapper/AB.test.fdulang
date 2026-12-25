@@ -1,0 +1,41 @@
+fn main() {
+    let x = 0;
+    input(x);
+    if (x < -4095) { halt; } else {
+        if (x <= 0) {
+            shared(x);
+        } else {
+            if (x < 1) { halt; } else {
+                if (x <= 4095) {
+                    shared(x);
+                } else {
+                    halt;
+                }
+            }
+        }
+    }
+    if (x == 1) { abort; }
+    return 0;
+}
+
+fn shared(x) {
+    probe(x);
+    return 0;
+}
+
+fn kernel(x) {
+    let r = x;
+    if (x > 0) {
+        r = 0 - x;
+    }
+    return r;
+}
+
+fn probe(x) {
+    let r = kernel(x);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r + x > 0) { abort; }
+    return 0;
+}

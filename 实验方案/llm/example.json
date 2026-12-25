@@ -1,0 +1,20 @@
+{
+  "domain": "octagon",
+  "k": 1,
+  "source": "fn main(){let s=0;input(s);if(s < -4){halt;}if(s > 4){halt;}if(s < 0){probe(-3);}else{probe(2);}halt;} fn probe(x){let z=x;let y=z+2;if(y-z!=2){abort;}if(y==4){abort;}return 0;}",
+  "target_predicate": "y-z!=2",
+  "calls": {
+    "L": "Replace the two calls to probe by two distinct forwarders, each calling probe once.",
+    "M": "Replace both calls to probe by calls to the same forwarder, which calls probe once."
+  },
+  "assignments": {
+    "J": "let u=z; let y=u+2;",
+    "K": "let h=2; let y=z+h;"
+  },
+  "candidates": [
+    {"id":"V31","call":"L","assignment":"K"},
+    {"id":"V07","call":"M","assignment":"J"},
+    {"id":"V48","call":"L","assignment":"J"},
+    {"id":"V12","call":"M","assignment":"K"}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "split": "dev",
+  "rank_sha256": "3ba6324accf5f934f07bba13c8e8979de66ef3c73b91e298dda27fc52766ef34",
+  "truth_sha256": "b25db333b863a2f4f7ce4194bd5e7ebe24213f7494e6708647d0a2be5d8d4962",
+  "seeds": 48,
+  "informative": 48,
+  "zero_hit_seeds": 36,
+  "eligible": 324,
+  "positives": 48,
+  "invalid_in_pool": 0,
+  "hit_families": [
+    "F1",
+    "F2"
+  ],
+  "descriptive_only": true,
+  "random_max_absolute_gap": 0.04488888888888887,
+  "random_exact_macro": {
+    "1": 0.1111111111111111,
+    "2": 0.2222222222222222,
+    "4": 0.4444444444444444
+  },
+  "ceiling_macro": {
+    "1": 0.25,
+    "2": 0.5,
+    "4": 1
+  },
+  "hits_at_2": {
+    "diversity": 0.2013888888888889,
+    "history": 0.5,
+    "mechanism": 0.5,
+    "random": 0.22054166666666666
+  },
+  "state_minus_code": null,
+  "state_minus_mechanism": null,
+  "wall_limit_ms": 94.63251050000122,
+  "median_full12_ms": 94.63251050000122,
+  "median_filtered_ms": 47.17238625000038
+}

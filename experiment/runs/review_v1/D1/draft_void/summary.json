@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "quartets": 576,
+  "modes": {
+    "0001": 96,
+    "0000": 192,
+    "0011": 288
+  },
+  "results": {
+    "已恢复": 48,
+    "无需动作": 192,
+    "未恢复": 288,
+    "待核实": 48
+  },
+  "actions": {
+    "increase_k": 96,
+    "single_point": 48,
+    "none": 192,
+    "locate_first_failure": 288,
+    "e2_relation": 48
+  },
+  "validations": {
+    "已恢复": 96,
+    "未恢复": 48,
+    "不适用": 480,
+    "待核实": 48
+  },
+  "e2": {
+    "status": "pending",
+    "rows": 48,
+    "note": "Replace 待核实 with E2 measurement after the E2 run is attached."
+  },
+  "ffmpeg_control": {
+    "source": "out/control",
+    "status": "passed",
+    "differential_checks": 33554432,
+    "trace_mismatches": 0,
+    "contexts_rows": 30,
+    "summary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "interpretation": "FFmpeg 对照用于检查等深包装的上下文效应，不能替代 E2。"
+  }
+}

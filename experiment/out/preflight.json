@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-21T15:02:23.609381+00:00",
+  "status": "passed",
+  "stage": "non_model_orders_only",
+  "holdout_ab_accessed": false,
+  "holdout_seeds": 48,
+  "holdout_singles": 384,
+  "single_fp": 96,
+  "single_fn": 0,
+  "primary_seeds": 48,
+  "candidate_count": 288,
+  "pool_sizes": {
+    "9": 24,
+    "3": 24
+  },
+  "paired_shuffles": 144,
+  "random_permutations": 48000,
+  "model_requests": {
+    "dev": 16,
+    "holdout": 288
+  },
+  "packet_sha256": "d4bf6d5772766cd0fd1ee6f9fb6a4c24091d7d1b9f1caf571dbab74f59f32b2f",
+  "locked_input_digests": {
+    "rankings": "ac371e059349c7041cdd4fadf18374154718213ef55c5c25be3b952871af2053",
+    "requests": "2d7a3930cdb74c64a8540a1d631c07542deff6e8b50af6746dbd4dc6be8bbf83",
+    "protocol": "09519bc4879db177f678bbc1331675ebd0fc3cb21ff01a18ac5955ce9eb2ac00",
+    "validator": "3390f74344bbf37349a6a5c4097d3d4315f73e2fe9bf1db1244c4b70c90dd66b",
+    "design": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+    "seed_plan": "dbe38dd73a1f66e54c5e96875e1cbf7f01c62087852449f7a5141165e1944ec4",
+    "generator.py": "5a2ba31ab9323887269323bb4b26a4f60a1cc187c53fe95b6c560af261d7c951",
+    "analysis_runs.py": "0cc95a492e1d2526356096efe766fce104180dc29c2b38d4b27cbb45226279fa",
+    "trace.hpp": "1a34ceb5f31764b1760a65b349d28d864960875a2f79591c8a2309ca9d3e5cff",
+    "diagnostics.py": "11d03d64a30c67c81ef8140e18617a11dbb6e044d975e09e7026a546a1ac307e",
+    "interventions.py": "89167df5a52ac63f222f1559a648701889d89d788430d8f0dc59d5b045dcee91",
+    "blind_pool.py": "35ac8a81df97f01536e1690375f5f0c982cbac5ebcf067d72d5c8f30474b3b99",
+    "llm_inputs.py": "916ae1941926c8eb064f73f642758814a93392a494eb0319c3c184ba56dfae8c",
+    "baselines.py": "ff472946e8feab638fbebcadd78c569811ebb179de60b10f01011a807756cd96",
+    "ranking.py": "8ec3696fcffa170fd3bdc565f6c4fb9aa4092c287d6858353b9961fbdf5dd227",
+    "evaluate.py": "70d86ef8ccdd262d43ff7fff1922992bd67e1c3246ab35936323d952f2f3f9dc",
+    "freeze.py": "04d430a81061c6c19539e56307a859445d08c2599501ca071df4f9de4b22def6",
+    "confirmatory.py": "4b3e2798c5eedf1c403961a5163b6332927d2d7602957bd93164de2c551842c4",
+    "build/fdulang": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+    "build/trace": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3",
+    "build/helper_affine": "050f668be0125a1388ad5307c234532d94e33b172ee95244d0957bc353aba823",
+    "build/singleton": "84314a1d15dbb23274facc935bffb65f662e447f4c9bd80e1d3362f6ec96a2d9"
+  }
+}

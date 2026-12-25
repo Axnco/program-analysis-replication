@@ -1,0 +1,48 @@
+{
+  "split": "holdout",
+  "rank_sha256": "ac371e059349c7041cdd4fadf18374154718213ef55c5c25be3b952871af2053",
+  "truth_sha256": "b5458d4772742e227bac221249535d853a87c694dc8f6ab9cb2586b9ae8025ee",
+  "seeds": 48,
+  "informative": 48,
+  "zero_hit_seeds": 24,
+  "eligible": 288,
+  "positives": 96,
+  "invalid_in_pool": 0,
+  "hit_families": [
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+  ],
+  "descriptive_only": false,
+  "random_max_absolute_gap": 0.05411111111111111,
+  "random_exact_macro": {
+    "1": 0.2222222222222222,
+    "2": 0.4444444444444444,
+    "4": 0.8888888888888888
+  },
+  "ceiling_macro": {
+    "1": 0.5,
+    "2": 1,
+    "4": 2
+  },
+  "hits_at_2": {
+    "code": 0.8194444444444444,
+    "code_combined_cap": 0,
+    "code_fallback": 0.9583333333333334,
+    "code_valid": 0.9583333333333334,
+    "diversity": 0.41666666666666663,
+    "history": 1,
+    "mechanism": 1,
+    "random": 0.44808333333333333,
+    "state": 0.7916666666666666,
+    "state_combined_cap": 0.013888888888888888,
+    "state_fallback": 0.9722222222222222,
+    "state_valid": 0.9652777777777778
+  },
+  "state_minus_code": -0.02777777777777779,
+  "state_minus_mechanism": -0.20833333333333337,
+  "wall_limit_ms": 94.63251050000122,
+  "median_full12_ms": 59.556645166594535,
+  "median_filtered_ms": 29.219582793302834
+}

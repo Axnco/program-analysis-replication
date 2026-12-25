@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "quartets": 576,
+  "e2_source": "runs/review_v1/E2/final01/effects.csv",
+  "inputs": {
+    "out/holdout/analysis.csv": "d0c7d855a9e7d8bb114ad0d8421629eeba1f6ac6c1246cc837c12e4c2b712ed2",
+    "out/holdout_diagnostics/singles.jsonl": "bc42ffa999bb4a28582083675b36fe4d97fee65e1f0ff0792bd57204a79d9102",
+    "out/holdout_diagnostics/combined.jsonl": "e46640186e6ee8af4e2f8f0e18b45f7dfa5afdf5df965d3c4862e8c23c296580",
+    "out/holdout_diagnostics/effects.csv": "5340ec0511041b6cb3a74c8a0902588879f31f29b6ef7384ee4d1fafdff2f1e3",
+    "out/dataset/versions.jsonl": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+    "extensions/review_v1/D1/diagnosis.py": "60901d4db43b47f8a214763d2526f2ea9e234dd813b6244c662527865ea1f4dc",
+    "extensions/review_v1/D1/test_diagnosis.py": "3ccc97db7dd075706fe0fd382b67ea71eca9e7c2f2ee3297d1b43e10cd05ca92",
+    "extensions/review_v1/D1/README.md": "7f252182614d3e8b70fc4163f7f96002dfcc4dd32aab52464242c67c79f183b7",
+    "runs/review_v1/E2/final01/effects.csv": "a3d56b6c7b15c3d26cef43cec955b7d79f7aedf009a712507659f358920d2bb1"
+  },
+  "outputs": {
+    "runs/review_v1/D1/scan_007/diagnosis.csv": "2f6c16c3152403e2a0c8d4c2c684d7778e8b0be4112c850a9de400c22e3aeace",
+    "runs/review_v1/D1/scan_007/summary.json": "f5fc4d9355a5204c66117ac788430d4d694383311e233a700b550d7c456b3561",
+    "runs/review_v1/D1/scan_007/summary.md": "0ef95e7d14b115544452c1830cfbb49201252ceec778cdc458ac476917121fb5"
+  }
+}

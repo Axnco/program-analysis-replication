@@ -1,0 +1,49 @@
+// Adapted from webmproject/libwebp a4d7a715337ded4451fec90ff8ce79728e04126c src/dsp/lossless.c L42-53 (AddSubtractComponentFull).
+// SPDX-License-Identifier: BSD-3-Clause
+// Experimental harness and FDULang translation. See external/README.md.
+fn main() {
+    let a = 0; let b = 0; let c = 0;
+    input(a); input(b); input(c);
+    if (a < 0) { halt; }
+    if (a > 255) { halt; }
+    if (b < 0) { halt; }
+    if (b > 255) { halt; }
+    if (c < 0) { halt; }
+    if (c > 255) { halt; }
+    if (a <= b) {
+        shared(a, b, c);
+    } else {
+        shared(a, b, c);
+    }
+    return 0;
+}
+
+fn shared(a, b, c) { return probe(a, b, c); }
+
+fn probe(a, b, c) {
+    let r = clip255(a + b - c);
+    let expected = 0;
+    input(expected);
+    if (r != expected) { abort; }
+    if (r < 0) { abort; }
+    if (r > 255) { abort; }
+    if (a <= c) {
+        if (c <= b) {
+            if (r < a) { abort; }
+            if (r > b) { abort; }
+        }
+    }
+    if (a == b) {
+        if (b == c) {
+            if (r != a) { abort; }
+        }
+    }
+    if (r == 0) { abort; }
+    return 0;
+}
+
+fn clip255(x) {
+    if (x < 0) { return 0; }
+    if (x > 255) { return 255; }
+    return x;
+}

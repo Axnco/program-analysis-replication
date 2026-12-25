@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "command": "python3 -B reproduce.py tmp/replication",
+  "matches": {
+    "kernels/grid.csv": {
+      "first_sha256": "e6c25a04bc221b9e5bc91260eddbe29b9cc8496ba40f8840487809e6eca9c180",
+      "second_sha256": "e6c25a04bc221b9e5bc91260eddbe29b9cc8496ba40f8840487809e6eca9c180"
+    },
+    "kernels/quartets.csv": {
+      "first_sha256": "c0baf4892f55fbc06ae5cb766465083b34612e2250af9b19b2d78b9880e141bd",
+      "second_sha256": "c0baf4892f55fbc06ae5cb766465083b34612e2250af9b19b2d78b9880e141bd"
+    },
+    "kernels/sources.json": {
+      "first_sha256": "10fb3ad37c88a6e0703c7d2660291441d9dc3c1dd7bdeb36da3a39de7a1e8829",
+      "second_sha256": "10fb3ad37c88a6e0703c7d2660291441d9dc3c1dd7bdeb36da3a39de7a1e8829"
+    },
+    "control/contexts.csv": {
+      "first_sha256": "0b09bbe23686fa703640be72c5122f8a31ce99b96aa68988ec73196b5a64f7d7",
+      "second_sha256": "0b09bbe23686fa703640be72c5122f8a31ce99b96aa68988ec73196b5a64f7d7"
+    },
+    "svcomp.json": {
+      "first_sha256": "2e635ff0e8732ab10e803c633dbb843a514253a31ede541d65f194c205e06055",
+      "second_sha256": "2e635ff0e8732ab10e803c633dbb843a514253a31ede541d65f194c205e06055"
+    }
+  },
+  "svcomp_cases_identical": true
+}

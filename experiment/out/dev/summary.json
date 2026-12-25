@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+  "design_sha256": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+  "split": "dev",
+  "versions": 960,
+  "seeds": 48,
+  "jobs": 5,
+  "runs": 19200,
+  "extra_runs": 0,
+  "shuffle_seeds": [
+    20261221,
+    20261222
+  ],
+  "versions_sha256": "c29b5c5c46928978c7425040e7472cecdb751ada635f3698335b472117e16207",
+  "analysis": {
+    "mode": "inter",
+    "domains": [
+      "interval",
+      "octagon"
+    ],
+    "k": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "primary": {
+      "domain": "octagon",
+      "k": 1
+    },
+    "widen_delay": 2,
+    "max_iterations": 1000000,
+    "max_contexts": 10000,
+    "max_steps": 1000000,
+    "max_depth": 10000,
+    "max_variables_octagon": 128,
+    "timeout_seconds": 10,
+    "clean_runs": 2
+  },
+  "failed": 0,
+  "unstable": 0,
+  "fn": 0,
+  "quartets": 5760,
+  "singles": 3360,
+  "primary": {
+    "domain": "octagon",
+    "k": 1,
+    "total": 576,
+    "valid": 576,
+    "missed_positive": 0,
+    "missing": 0,
+    "n0000": 276,
+    "n0001": 48,
+    "n0010": 0,
+    "n0011": 252,
+    "n0100": 0,
+    "n0101": 0,
+    "n0110": 0,
+    "n0111": 0,
+    "n1000": 0,
+    "n1001": 0,
+    "n1010": 0,
+    "n1011": 0,
+    "n1100": 0,
+    "n1101": 0,
+    "n1110": 0,
+    "n1111": 0,
+    "eligible": 324,
+    "rate": 0.14814814814814814,
+    "p0": 576,
+    "rate_p0": 0.08333333333333333,
+    "rate_including_fn": 0.14814814814814814,
+    "defined_families": 4,
+    "macro_rate": 0.16666666666666666
+  }
+}

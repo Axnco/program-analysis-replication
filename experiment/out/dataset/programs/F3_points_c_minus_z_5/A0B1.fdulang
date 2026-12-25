@@ -1,0 +1,22 @@
+fn main() {
+    let s = 0;
+    input(s);
+    if (s < -4) { halt; }
+    if (s > 4) { halt; }
+    if (s < 0) { probe(-3); } else { probe(2); }
+    halt;
+}
+
+fn probe(x) {
+    let z = choose(x);
+    let h = 5;
+    let y = h - z;
+    if (y + z != 5) { abort; }
+    if (y == 4) { abort; }
+    return 0;
+}
+
+fn choose(x) {
+    if (x < 0) { return x + 1; }
+    return x - 1;
+}

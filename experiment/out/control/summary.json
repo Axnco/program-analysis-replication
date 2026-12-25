@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "binary_sha256": "317df3cceed7c41ed45d3eb68882182208de8d60badf5dccae86aced56513631",
+  "design_sha256": "bbe39fb1b0d8ff94ff7e503d8327fda79abd63dc9c3d10570ac8b046ea08a17d",
+  "trace_sha256": "fa8c9cbc5cce6bbce29b3fec8751b14c6fc20f5afacc6789737053378d46e3b3",
+  "script_sha256": "ef6d73142bd57ffb2f7dd005b548fe3f2783257a44b31bbd5723c74dea0c7112",
+  "D": {
+    "checks": 16777216,
+    "zero_hits": 766,
+    "sum": 2139095040,
+    "sha256": "a0c661746882d3cad9923b1c2d6cbc57b86d68b832093b7f6942e385cc480cb3",
+    "test_sha256": "38e16d2f9cadd83c3d30d19821ef20d2c01b8774e428d84f2562b3bb910affb0"
+  },
+  "DB": {
+    "checks": 16777216,
+    "zero_hits": 766,
+    "sum": 2139095040,
+    "sha256": "7240747a49f3568adb400074685066a9b31b67259b279a0097f5ec015120af2d",
+    "test_sha256": "f3176fd21a6fb0dfeb43bd3277f4d2ca4c8b59a87f73b55b19754438065e2e8d"
+  },
+  "differential_checks": 33554432,
+  "paired_analyses": 30,
+  "trace_mismatches": 0
+}

@@ -10,3 +10,7 @@ experiment/out/build/
 experiment/tmp/
 experiment/runs/*/work/
 **/build/
+experiment/out/**/*.o
+experiment/out/**/grid
+experiment/out/**/fdulang
+experiment/out/**/trace

@@ -9,3 +9,4 @@ code/build/
 experiment/out/build/
 experiment/tmp/
 experiment/runs/*/work/
+**/build/

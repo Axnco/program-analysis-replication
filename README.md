@@ -5,6 +5,30 @@ Yang Li · 程序分析课程
 
 两个变换各自保留安全性证明，组合起来为什么会触发误报？本实验在 FDULang 上对照原程序 P、两个单项变换 A 和 B，以及组合 AB。四位模式按 P、A、B、AB 排列，1 表示误报。主配置采用八边形域，调用串长度为 1。留出集的 576 组中，288 组的前三位均为 0，其中 96 组出现 `0001`，即仅组合后误报，条件比例为 33.33%。
 
+## 助教快速复现
+
+下面的流程从 GitHub 全新克隆开始，适合直接核对归档结果。默认流程需要 Python 3.9 及以上版本、Bash 和支持 C++17 的编译器。实验复核只使用仓库内的归档数据，不需要 Conda、API 密钥或网络访问。
+
+```bash
+git clone https://github.com/Axnco/program-analysis-replication.git
+cd program-analysis-replication
+./run_reproduce.sh
+```
+
+命令退出码为 `0` 且终端出现下面的最后一行时，复现检查通过：
+
+```text
+PASS: metrics, paired rankings and width checks match the archived reference files.
+```
+
+如果机器没有 C++17 编译器，可以跳过语法检查，直接运行 Python 归档复核：
+
+```bash
+./run_reproduce.sh --replay
+```
+
+脚本没有执行权限时，将第一条运行命令改为 `bash run_reproduce.sh`。若提示缺少 Python，请安装 Python 3.9 或更高版本后重新执行。脚本只在临时目录写入重算文件，不会修改仓库中的归档结果。
+
 ## 一键离线复核
 
 在仓库根目录打开终端，执行以下命令。需要 Bash、Python 3.9 及以上版本和支持 C++17 的编译器。复核只用 Python 标准库，无需安装 Conda、联网或配置模型密钥。

@@ -101,7 +101,7 @@ class OracleTest(unittest.TestCase):
 
     def test_full_crossing_concrete_only(self):
         from generator import render, site_map
-        path = Path(__file__).resolve().parents[1] / "实验方案" / "seed_plan.csv"
+        path = Path(__file__).resolve().parent / "config" / "seed_plan.csv"
         with path.open(encoding="utf-8", newline="") as f:
             rows = list(csv.DictReader(f))
         self.assertEqual(len(rows), 96)

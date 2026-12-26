@@ -217,7 +217,7 @@ def summary(info, group):
               '- 按 (seed, delta, a, b) 连接 predictions.csv 与 observed.csv。'
               'analysis.csv 为程序级结果，by_delta.csv 为分组结果，exceptions.csv 保留未通过项。'
               '原始记录见 executions.jsonl、raw.jsonl 和 trace.jsonl。',
-              "", "## 复算与重跑", "", "在期末论文的实验目录内，使用 fdulang-paper 环境。"
+              "", "## 复算与重跑", "", "在experiment 目录内，使用 fdulang-paper 环境。"
               "第一条命令只读复算。重新执行时请选用尚不存在的批次名。", "", "```sh",
               *info["commands"], "```", ""]
     return "\n".join(lines)

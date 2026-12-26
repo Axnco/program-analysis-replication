@@ -11,7 +11,7 @@ import generator as g
 class GeneratorTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        path = Path(__file__).resolve().parents[1] / "实验方案" / "seed_plan.csv"
+        path = Path(__file__).resolve().parent / "config" / "seed_plan.csv"
         with path.open(encoding="utf-8", newline="") as src:
             cls.rows = list(csv.DictReader(src))
         cls.example = next(r for r in cls.rows if r["planned_id"] == "F1_points_z_plus_c_2")

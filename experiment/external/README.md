@@ -15,7 +15,7 @@
 | 开源项目 | [stb 2186693](https://github.com/nothings/stb/blob/21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h#L4738-L4749) | [stb_image.h](upstream/stb_image.h) | PNG 预测 stbi__paeth |
 | 开源项目 | [libwebp a4d7a71](https://github.com/webmproject/libwebp/blob/a4d7a715337ded4451fec90ff8ce79728e04126c/src/dsp/lossless.c#L42-L53) | [lossless.c](upstream/lossless.c) | AddSubtractComponentFull 与 Clip255 |
 
-上游代码及贡献者声明保留在原文件。许可见 [SV-Benchmarks](svcomp/upstream/LICENSES/Apache-2.0.txt)、[FFmpeg](upstream/COPYING.LGPLv2.1)、[stb 文件末尾](upstream/stb_image.h)和 [libwebp](upstream/COPYING)。[校验清单](../out/kernels/sources.json)给出每个文件的 SHA-256 和精确行号。论文里需归属原函数及验证任务。本文添加的工作包括映射、输入驱动、变换、性质检查、差分测试及对照实验。
+上游代码及贡献者声明保留在原文件。许可见 [SV-Benchmarks](svcomp/upstream/LICENSES/Apache-2.0.txt)、[FFmpeg](upstream/COPYING.LGPLv2.1)、[stb 文件末尾](upstream/stb_image.h)和 [libwebp](upstream/COPYING)。[校验清单](../out/kernels/sources.json)给出每个文件的 SHA-256 和精确行号。使用这些来源时需归属原函数及验证任务。本文添加的工作包括映射、输入驱动、变换、性质检查、差分测试及对照实验。
 
 ## 2　两层证据
 

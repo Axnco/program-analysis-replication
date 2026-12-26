@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = Path(__file__).resolve().parent
 CODE = ROOT.parent / "code"
-PLAN = ROOT.parent / "实验方案"
+PLAN = ROOT / "config"
 CXX = os.environ.get("CXX", "c++")
 FLAGS = ["-std=c++17", "-O2", "-Wall", "-Wextra", "-Wpedantic"]
 SOURCES = ["frontend.cpp", "ir.cpp", "runtime.cpp", "analysis.cpp", "interprocedural.cpp",

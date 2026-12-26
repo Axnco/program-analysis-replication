@@ -10,7 +10,7 @@ import re
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-PLAN = ROOT.parent / "实验方案"
+PLAN = ROOT / "config"
 SINGLES = ROOT / "out/blind_pool/singles.jsonl"
 SEEDS = PLAN / "seed_plan.csv"
 DELTAS = range(8)

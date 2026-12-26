@@ -28,7 +28,7 @@ A1、A2 的 w=3，B1 在 δ=3 时首次清除误报，B4 在 δ=6 时首次清�
 
 ## 复算与重跑
 
-在期末论文的实验目录内，使用 fdulang-paper 环境。第一条命令只读复算。重新执行时请选用尚不存在的批次名。
+在experiment 目录内，使用 fdulang-paper 环境。第一条命令只读复算。重新执行时请选用尚不存在的批次名。
 
 ```sh
 python -B extensions/review_v1/E1/report.py scan_001 --verify

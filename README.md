@@ -32,7 +32,7 @@ PASS: metrics, paired rankings and width checks match the archived reference fil
 | 材料 | 位置与核对要点 |
 |---|---|
 | FDULang 系统 | [实现](code/src/)、[头文件](code/include/)、[课程回归集](code/tests/labs/) 共 46 个程序，276 次分析 |
-| 实验设计与生成器 | [设计](实验方案/design.json)、[96 个种子](实验方案/seed_plan.csv)、[变换生成器](experiment/generator.py)、[独立解释器](experiment/oracle.py) |
+| 实验配置与生成器 | [设计](experiment/config/design.json)、[96 个种子](experiment/config/seed_plan.csv)、[变换生成器](experiment/generator.py)、[独立解释器](experiment/oracle.py) |
 | 合成测试集 | [程序](experiment/out/dataset/programs/) 共 1,920 份，每份检查 9 个域内和 4 个域外输入，见[具体执行汇总](experiment/out/dataset/validation.json) |
 | 主实验 | [开发集](experiment/out/dev/)与[留出集](experiment/out/holdout/)的 `raw.jsonl` 保存逐次输出，[复核汇总](experiment/out/audit/metrics.json) 给出各模式计数 |
 | 机制与扩展 | [留出集干预](experiment/out/holdout_diagnostics/)、[阈值扫描](experiment/runs/review_v1/E1/scan_001/by_delta.csv)、[状态迁移](experiment/runs/review_v1/W1/migration_001/edges.csv) |

@@ -14,6 +14,6 @@
 - out/diagnostics 和 out/holdout_diagnostics 保存固定点轨迹与干预。width_check.py 只使用合格 B1 和 B4。该推导是探索性核对。开发期定义的 V 已经使用同一个区间近似，不能当成第二个独立预测器。
 - out/blind_pool 的 manifest.json 含评分映射，requests 内为实际匿名输入。out/model 保留每份请求的响应文本、错误和用量，没有密钥、服务地址或推理内容。开发记录沿用原始总量超限标志。主分析用可见输出复核，第二口径使用含推理的输出总量。
 - out/scores_holdout 的 macro.csv、families.csv 和 leave_one_out.csv 分别对应总体、家族和移除一个家族的排序比较。out/audit/rounds.csv 中每一行是同种子同顺序下的两次请求。code_ok 和 state_ok 区分服务失败与合法排序未命中。
-- out/kernels 与 out/control 提供外部函数的穷举摘要、告警模式和上下文记录。外部验证的上游来源及版本见 sources.json 和论文引用。
+- out/kernels 与 out/control 提供外部函数的穷举摘要、告警模式和上下文记录。外部验证的上游来源及版本见 sources.json 和来源记录。
 
-此目录是离线结果核验包，仓库根目录同时包含课程项目源码、测试集和第三方原始 C 工程。重新执行静态分析和外部差分实验需要 C/C++ 编译器。核验过程不需要论文源码、排版工具、模型服务或 API 密钥。
+此目录是离线结果核验包，仓库根目录同时包含课程项目源码、测试集和第三方原始 C 工程。重新执行静态分析和外部差分实验需要 C/C++ 编译器。核验过程不需要排版工具、模型服务或 API 密钥。

@@ -1,6 +1,6 @@
 # 外部基准实验
 
-[两页论文小节](../output/pdf/benchmark.pdf) · [LaTeX 正文](paper/section.tex) · [参考文献](paper/benchmarks.bib) · [矢量图](paper/contexts.pdf) · [总实验记录](../README.md)
+[总实验记录](../README.md) · [SV-Benchmarks 任务说明](svcomp/README.md)
 
 **结论**　FFmpeg 中值函数的移植版在八边形域、k=1 时，原版可证明三条关系性质。两处调用共用包装后新增三处误报，改为独立包装或提高 k 均可恢复。提取返回标量的辅助函数也会损失关系，k 增至 4 仍未恢复。三个项目中均未观察到单项保持、仅组合丢失的 0001。该负结果应与生成数据的正结果并列讨论。
 
@@ -56,8 +56,8 @@ python3 -B -m unittest test_external -v
 
 已在独立目录从源码重编译并重跑。两次实验的五份核心输出逐字节一致，详见[复现校验记录](../out/external_replication.json)。
 
-新目录中 svcomp.json 对应本次的 svcomp/results.json。kernels 和 control 目录分别对应四版本与等深度对照。单元测试的错误注入使用当前 out/kernels/grid。论文入口为 [benchmark.tex](paper/benchmark.tex)，合入主文时一并引入 section.tex、contexts.pdf 与 benchmarks.bib。现成矢量图可直接使用。[figure.py](paper/figure.py) 在 macOS 上通过 ReportLab 和系统字体从 out/control/contexts.csv 重绘该图。
+新目录中 `svcomp.json` 对应本次的 `svcomp/results.json`。`kernels` 和 `control` 目录分别对应四版本与等深度对照。单元测试的错误注入使用归档的外部实验记录。复现分析所需的原始数据、上游快照和许可文件均保留在本目录及 `out/` 中。
 
 ```sh
-tectonic -o output/pdf external/paper/benchmark.tex
+python3 -B test_external.py -v
 ```

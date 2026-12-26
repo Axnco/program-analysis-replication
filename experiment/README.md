@@ -1,10 +1,8 @@
 # 语义保持变换与过程间数值分析精度
 
-[Agent 协作交接](../AGENT_HANDOFF.md) · [审查回应与后续实验计划](../审查回应与后续实验计划.md)
+本目录包含实验脚本、测试集、分析日志、外部 benchmark、扩展实验记录和离线核验工具。论文排版文件与 PDF 不属于本复现仓库。
 
-**P0 修订版**　[论文 PDF](output/pdf/FDULang-IEEE-P0.pdf) · [LaTeX 源码](output/FDULang-IEEE-P0-LaTeX.zip) · [追加实验包](output/FDULang-P0-evidence.zip) · [三项结果与复核步骤](P0复核说明.md)
-
-**原始归档**　[IEEE 双栏论文 PDF](output/pdf/FDULang-IEEE.pdf) · [会议稿 LaTeX 源码包](output/FDULang-IEEE-LaTeX.zip) · [原长稿 PDF](output/pdf/main.pdf) · [长稿源码包](output/paper-latex.zip) · [离线核验包](output/evidence.zip) · [核验说明](REPLAY.md) · [实验协议](../实验方案/实验方案.md) · [文献调研](../方案A调研/调研报告.md)
+[离线核验说明](REPLAY.md) · [实验方案](../实验方案/实验方案.md) · [追加实验复核](P0复核说明.md)
 
 **主要发现**　固定八边形域和调用串长度 1，留出集共有 576 个四元组。原版及单项都通过的 288 个中，96 个仅在组合后误报，四个家族各 24/72。全部来自点值布局上的共享包装与 B1 或 B4。对 B1 识别单点变量可消除其中的 48 个误报。另取 FFmpeg、stb_image、libwebp 的数值函数移植到 FDULang，观察到单项精度损失，但没有观察到组合独有误报。15 条外部性质中只有 6 条字节边界满足合格前提。
 
@@ -61,9 +59,9 @@ python3 -B reproduce.py new-full --scope all --jobs 4
 - [静态实验](analysis_runs.py)验证源码、分组及二进制摘要，开发分析只接受 F1–F4。[干预构建](interventions.py)和[机制实验](diagnostics.py)记录收敛后的状态与告警对照。[外部实验](external/README.md)使用独立的数据清单和原生 C 对照程序。
 - [开发请求构建](llm_inputs.py)只读已核验的单项源码和单项轨迹。给模型的输入限于 prompt.txt 及一条匿名请求，manifest.json 是评分侧映射。正式模型使用服务标识 gpt-6-luna，底层权重快照不可得。已保存的响应允许独立离线重算，无须再次调用模型。重建预筛和基线的步骤见[排序复现流程](排序实验.md)。
 
-## 论文与核验
+## 结果核验
 
-[当前会议稿主文件](paper/ieee-review/main.tex)采用 IEEEtran conference A4 双栏版式，版式参考课程提供的会议论文样稿。见[编译说明与引用来源](paper/ieee-review/README.md)、[署名区](paper/ieee-review/author.tex)和[BibTeX 文献库](paper/ieee-review/references.bib)。[原长稿主文件](paper/full/main.tex)可用 Tectonic 或 XeLaTeX 加 BibTeX 编译。文末包含外部样本来源与工具使用说明。[表格生成](paper/tables.py)和[图形生成](paper/figures.py)直接读取归档结果。可按以下顺序复核原始记录。
+结果核验脚本直接读取 `out/` 中的归档数据，不依赖论文源文件或排版工具。可以按以下顺序复核原始记录。
 
 ```sh
 python -B freeze.py verify
@@ -71,4 +69,4 @@ python -B results_audit.py
 python -B width_check.py holdout --stage compare
 ```
 
-[开发集排序单页](output/pdf/ranking.pdf)与[外部基准小节](output/pdf/benchmark.pdf)保留早期阶段的独立稿件，最终结果见会议稿。外部实验为追加研究，独立包装对照是在观察到 FFmpeg 结果后加入的。
+外部实验为追加研究，独立包装对照是在观察到 FFmpeg 结果后加入的。对应的原始数据和运行记录均保存在 `external/`、`out/` 和 `runs/review_v1/`。

@@ -1,12 +1,12 @@
 # 离线核验说明
 
-此包用于从已存的分析器输出和匿名排名独立重算论文主要结果。使用 Python 3.9 以上版本，只依赖标准库。无需密钥、网络或课程二进制。解压后在包含 results_audit.py 的目录运行
+此包用于从已存的分析器输出和匿名排名独立重算主要实验结果。使用 Python 3.9 以上版本，只依赖标准库。无需密钥、网络或课程二进制。解压后在包含 results_audit.py 的目录运行
 
     python3 -B results_audit.py --save replay
     python3 -B width_check.py dev --stage compare
     python3 -B width_check.py holdout --stage compare
 
-第一条命令输出 JSON 和逐轮配对表，可分别与 out/audit/metrics.json 及 rounds.csv 对照。后两条从单项日志重建 B1、B4 的局部预测，并将逐案例比较重新写入 out/audit 下对应的 width_result.csv 文件。文件清单可在重新生成前用 shasum -a 256 -c SHA256SUMS 核对。摘要用于发现文件变动，不证明独立时间戳。
+第一条命令输出 JSON 和逐轮配对表，可分别与 out/audit/metrics.json 及 rounds.csv 对照。后两条从单项日志重建 B1、B4 的局部预测，并将逐案例比较重新写入 out/audit 下对应的 width_result.csv 文件。摘要用于发现文件变动，不证明独立时间戳。
 
 ## 数据对应关系
 
@@ -16,4 +16,4 @@
 - out/scores_holdout 的 macro.csv、families.csv 和 leave_one_out.csv 分别对应总体、家族和移除一个家族的排序比较。out/audit/rounds.csv 中每一行是同种子同顺序下的两次请求。code_ok 和 state_ok 区分服务失败与合法排序未命中。
 - out/kernels 与 out/control 提供外部函数的穷举摘要、告警模式和上下文记录。外部验证的上游来源及版本见 sources.json 和论文引用。
 
-此包是离线结果核验包，不含课程项目源码、编译器、模型服务配置、课程程序或第三方原始 C 工程。重新执行静态分析和外部差分实验需要原项目及对应依赖。paper/tables.py 可重建数据表，图形脚本另需 ReportLab 和 macOS 字体。论文源码包已含所有表格和矢量图，编译时不需要运行这些脚本。
+此目录是离线结果核验包，仓库根目录同时包含课程项目源码、测试集和第三方原始 C 工程。重新执行静态分析和外部差分实验需要 C/C++ 编译器。核验过程不需要论文源码、排版工具、模型服务或 API 密钥。

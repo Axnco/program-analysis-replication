@@ -1,7 +1,7 @@
 """Simulation tests for the R1 runner.
 
-These tests never invoke the analyzer, native checker, model service, PDF
-tooling, or any real R1 batch.  They exercise logical site binding, stable
+These tests never invoke the analyzer, native checker, model service, or any
+real R1 batch.  They exercise logical site binding, stable
 round classification, screening order, and denominator handling.
 """
 import importlib.util

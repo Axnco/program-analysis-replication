@@ -1,4 +1,4 @@
-# 程序分析期末论文复现手册
+# 程序分析实验复现仓库
 
 **How Do Composed Semantics-Preserving Transformations Introduce False Positives in Static Analysis?**  
 Yang Li · 程序分析课程
@@ -43,7 +43,7 @@ PASS: metrics, paired rankings and width checks match the archived reference fil
 
 ## 从源码重新运行
 
-一键复核使用已有记录。若要实际编译分析器并重新执行测试，请准备支持 C11 和 C++17 的编译器，默认使用 `cc` 和 `c++`，可通过 `CC` 和 `CXX` 指定。论文原实验运行于 macOS arm64，使用 Apple Clang 17。以下命令任选其一，从仓库根目录运行。每次指定尚不存在的输出目录，资源有限时可改用 `--jobs 1`。
+一键复核使用已有记录。若要实际编译分析器并重新执行测试，请准备支持 C11 和 C++17 的编译器，默认使用 `cc` 和 `c++`，可通过 `CC` 和 `CXX` 指定。本实验运行于 macOS arm64，使用 Apple Clang 17。以下命令任选其一，从仓库根目录运行。每次指定尚不存在的输出目录，资源有限时可改用 `--jobs 1`。
 
 ```bash
 # 重建合成数据、课程回归、开发集分析、干预和开发排序输入

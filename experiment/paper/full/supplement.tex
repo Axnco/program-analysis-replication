@@ -1,9 +1,0 @@
-\section*{附录\quad 家族差异与敏感性分析}
-\addcontentsline{toc}{section}{附录 家族差异与敏感性分析}
-\input{families}
-\input{omitted}
-\input{usage}
-\input{matched}
-\input{sensitivity}
-
-\topic{核验路径}在离线材料根目录执行 \texttt{python3 -B results\_audit.py}，脚本按程序偏移匹配检查点，从两轮原始告警重建四位模式，再按匿名候选映射独立计算每个种子的命中数和宏平均。运行 \texttt{width\_check.py} 的 \texttt{compare} 阶段可复核区间推导。材料中的 \texttt{REPLAY.md} 给出逐项操作及文件对应关系。

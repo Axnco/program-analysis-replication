@@ -1,15 +1,15 @@
 # How Do Composed Semantics-Preserving Transformations Introduce False Positives in Static Analysis?
 
-This directory contains an English program-analysis course paper in the BACTracer-style IEEEtran conference two-column layout. It uses IEEEtran.bst and BibTeX. No venue, publication number, or copyright statement is supplied. Using this template does not imply submission or publication.
+This directory contains an English program-analysis course paper in the IEEEtran conference two-column layout used as a formatting reference for the course. It uses IEEEtran.bst and BibTeX. No venue, publication number, or copyright statement is supplied. Using this layout does not imply submission or publication.
 
 - [IEEE conference authoring tools and templates](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/authoring-tools-and-templates/)
 - [IEEEtran class and conference examples](https://ctan.org/texarchive/macros/latex/contrib/IEEEtran)
 - [IEEEtran bibliography style](https://ctan.org/pkg/ieeetran)
-- [BACTracer reference-paper directory](../../BACTracer/)
+- The conference layout is used only as a formatting reference and is unrelated to the experiment.
 
 ## Editing and compilation
 
-In Overleaf, upload the source archive, set `main.tex` as the main file, and select pdfLaTeX. Personal information is kept in `author.tex`. The layout follows the BACTracer reference paper's IEEEtran conference class with black headings and plain page numbers. It does not add custom headers, geometry, titlesec, or colored headings. Recheck the final column balance after editing. The artifact and tool-use statement remains at the end of the paper.
+In Overleaf, upload the source archive, set `main.tex` as the main file, and select pdfLaTeX. Personal information is kept in `author.tex`. The layout follows the IEEEtran conference class with black headings and plain page numbers. It does not add custom headers, geometry, titlesec, or colored headings. Recheck the final column balance after editing. The artifact and tool-use statement remains at the end of the paper.
 
 On a full local TeX Live installation, run:
 
@@ -27,7 +27,7 @@ The supplied `IEEEtran.cls` provides the document class and style. The manuscrip
 - `external.tex` compares public verification tasks and four open-source functions. `ranking.tex` reports the limited-budget model experiment.
 - `discussion.tex` contains threats to validity, the conclusion, and the tool-use statement.
 - `references.bib` manages 26 sources, including papers, a book chapter, course material, and external benchmark code.
-- `IEEEtran.cls` is the IEEEtran v1.8b class copied from the BACTracer reference package. `example.pdf`, `pairs.pdf`, `contexts.pdf`, and `thresholds.pdf` are the supplied vector figures. `migration.tex` contains the W1 transition figure source.
+- `IEEEtran.cls` is the IEEEtran v1.8b class used by the course layout. `example.pdf`, `pairs.pdf`, `contexts.pdf`, and `thresholds.pdf` are the supplied vector figures. `migration.tex` contains the W1 transition figure source.
 
 The supplementary evidence package is `../../output/FDULang-P0-evidence.zip`. It contains the post-unblinding threshold sweep and local-relation intervention records. The original verification package `../../output/evidence.zip` supports the main experiment and ranking results from the earlier draft. Reproduction steps are documented in each package. The course long paper and this manuscript use the same main experiment data. The primary results use the conditional false-positive rate and Hits@2 with failures scored as zero.
 

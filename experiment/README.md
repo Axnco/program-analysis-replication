@@ -63,7 +63,7 @@ python3 -B reproduce.py new-full --scope all --jobs 4
 
 ## 论文与核验
 
-[当前会议稿主文件](paper/ieee-review/main.tex)采用 BACTracer 参考稿同款的 IEEEtran conference A4 双栏版式。见[编译说明与引用来源](paper/ieee-review/README.md)、[署名区](paper/ieee-review/author.tex)和[BibTeX 文献库](paper/ieee-review/references.bib)。[原长稿主文件](paper/full/main.tex)可用 Tectonic 或 XeLaTeX 加 BibTeX 编译。文末包含外部样本来源与工具使用说明。未填写个人署名。[表格生成](paper/tables.py)和[图形生成](paper/figures.py)直接读取归档结果。可按以下顺序复核原始记录。
+[当前会议稿主文件](paper/ieee-review/main.tex)采用 IEEEtran conference A4 双栏版式，版式参考课程提供的会议论文样稿。见[编译说明与引用来源](paper/ieee-review/README.md)、[署名区](paper/ieee-review/author.tex)和[BibTeX 文献库](paper/ieee-review/references.bib)。[原长稿主文件](paper/full/main.tex)可用 Tectonic 或 XeLaTeX 加 BibTeX 编译。文末包含外部样本来源与工具使用说明。[表格生成](paper/tables.py)和[图形生成](paper/figures.py)直接读取归档结果。可按以下顺序复核原始记录。
 
 ```sh
 python -B freeze.py verify
